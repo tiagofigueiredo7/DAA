@@ -1,0 +1,303 @@
+﻿feature,tipo,coluna_original,descricao,n_valores_unicos,minimo,mediana,maximo,informacao_mutua_com_alvo
+DEG_URB,original codificada,DEG_URB,,3,0.0,1.0,2.0,0.0104
+SEX,original codificada,SEX,,2,0.0,1.0,1.0,0.0029
+PARTNERS,original codificada,PARTNERS,,3,-1.0,1.0,1.0,0.1497
+IN1,original codificada,IN1,,3,-1.0,1.0,1.0,0.0349
+IN3,original codificada,IN3,,64,-1.0,-1.0,74.0,0.0362
+IN4,original codificada,IN4,,69,-1.0,-1.0,80.0,0.0449
+HATLEVEL,original codificada,HATLEVEL,,9,0.0,2.0,8.0,0.264
+FT_PT,original codificada,FT_PT,,3,-1.0,-1.0,1.0,0.3025
+HHNBPERS_COD,original codificada,HHNBPERS_COD,,7,1.0,2.0,7.0,0.1656
+HHNBPERS_0_13_COD,original codificada,HHNBPERS_0_13_COD,,4,0.0,0.0,3.0,0.1476
+HH_ACT,original codificada,HH_ACT,,7,0.0,1.0,6.0,0.3331
+HH_INACT,original codificada,HH_INACT,,6,0.0,0.0,5.0,0.1289
+HHINCOME,original codificada,HHINCOME,,5,1.0,3.0,5.0,0.0839
+IN6,original codificada,IN6,,2,0.0,0.0,1.0,0.033
+HS1,original codificada,HS1,,5,0.0,2.0,4.0,0.1712
+HS2,original codificada,HS2,,2,0.0,1.0,1.0,0.1017
+HS3,original codificada,HS3,,3,0.0,0.0,2.0,0.0997
+CD1A,original codificada,CD1A,,2,0.0,0.0,1.0,0.0031
+CD1B,original codificada,CD1B,,2,0.0,0.0,1.0,0.015
+CD1C,original codificada,CD1C,,2,0.0,0.0,1.0,0.0079
+CD1D,original codificada,CD1D,,2,0.0,0.0,1.0,0.0275
+CD1E,original codificada,CD1E,,2,0.0,0.0,1.0,0.1205
+CD1F,original codificada,CD1F,,2,0.0,0.0,1.0,0.0102
+CD1G,original codificada,CD1G,,2,0.0,0.0,1.0,0.1289
+CD1H,original codificada,CD1H,,2,0.0,0.0,1.0,0.0539
+CD1I,original codificada,CD1I,,2,0.0,0.0,1.0,0.0517
+CD1J,original codificada,CD1J,,2,0.0,0.0,1.0,0.0505
+CD1K,original codificada,CD1K,,2,0.0,0.0,1.0,0.0019
+CD1L,original codificada,CD1L,,2,0.0,0.0,1.0,0.0019
+CD1M,original codificada,CD1M,,2,0.0,0.0,1.0,0.0404
+CD1N,original codificada,CD1N,,2,0.0,0.0,1.0,0.0142
+CD1O,original codificada,CD1O,,2,0.0,0.0,1.0,0.0146
+CD1P,original codificada,CD1P,,2,0.0,0.0,1.0,0.0803
+CD2,original codificada,CD2,,5,0.0,2.0,4.0,0.1006
+AC1A,original codificada,AC1A,,2,0.0,0.0,1.0,0.0007
+AC1B,original codificada,AC1B,,2,0.0,0.0,1.0,0.0066
+AC1C,original codificada,AC1C,,2,0.0,0.0,1.0,0.0023
+AW1,original codificada,AW1,,3,-1.0,-1.0,1.0,0.2998
+AW2_COD,original codificada,AW2_COD,,6,0.0,0.0,5.0,0.0607
+PL1,original codificada,PL1,,3,0.0,1.0,2.0,0.0578
+PL2,original codificada,PL2,,4,0.0,0.0,3.0,0.0386
+PL3,original codificada,PL3,,3,0.0,0.0,2.0,0.0155
+PL4,original codificada,PL4,,4,0.0,0.0,3.0,0.0503
+PL5,original codificada,PL5,,4,0.0,0.0,3.0,0.0634
+IN8,original codificada,IN8,,4,0.0,0.0,3.0,0.0059
+PL6,original codificada,PL6,,4,0.0,0.0,3.0,0.1078
+IN9,original codificada,IN9,,4,0.0,0.0,3.0,0.0908
+PL7,original codificada,PL7,,4,0.0,0.0,3.0,0.115
+PL8,original codificada,PL8,,4,0.0,0.0,3.0,0.0297
+PL9_tot,original codificada,PL9_tot,,4,0.0,0.0,3.0,0.0762
+PC1A,original codificada,PC1A,,5,-1.0,0.0,3.0,0.6919
+PC1B,original codificada,PC1B,,5,-1.0,0.0,3.0,0.7045
+PC1C,original codificada,PC1C,,5,-1.0,0.0,3.0,0.7056
+PC1D,original codificada,PC1D,,5,-1.0,0.0,3.0,0.6987
+PC1E,original codificada,PC1E,,5,-1.0,0.0,3.0,0.7166
+PC2,original codificada,PC2,,3,-1.0,-1.0,1.0,0.0833
+PC3,original codificada,PC3,,3,-1.0,-1.0,1.0,0.0792
+IN15,original codificada,IN15,,5,-1.0,0.0,3.0,0.6934
+HA1A,original codificada,HA1A,,6,-2.0,-1.0,3.0,0.7086
+HA1B,original codificada,HA1B,,6,-2.0,0.0,3.0,0.7074
+HA1C,original codificada,HA1C,,6,-2.0,0.0,3.0,0.732
+HA1D,original codificada,HA1D,,6,-2.0,0.0,3.0,0.7101
+HA1E,original codificada,HA1E,,6,-2.0,0.0,3.0,0.7223
+HA1F,original codificada,HA1F,,6,-2.0,-1.0,3.0,0.7275
+HA1G,original codificada,HA1G,,6,-2.0,0.0,3.0,0.7105
+HA2,original codificada,HA2,,3,-1.0,-1.0,1.0,0.2228
+HA3,original codificada,HA3,,3,-1.0,-1.0,1.0,0.2134
+PN2,original codificada,PN2,,5,0.0,0.0,4.0,0.0571
+MH1A,original codificada,MH1A,,4,0.0,0.0,3.0,0.0177
+MH1B,original codificada,MH1B,,4,0.0,0.0,3.0,0.023
+MH1C,original codificada,MH1C,,4,0.0,0.0,3.0,0.0165
+MH1D,original codificada,MH1D,,4,0.0,1.0,3.0,0.0237
+MH1E,original codificada,MH1E,,4,0.0,0.0,3.0,0.0078
+MH1F,original codificada,MH1F,,4,0.0,0.0,3.0,0.0147
+MH1G,original codificada,MH1G,,4,0.0,0.0,3.0,0.0158
+MH1H,original codificada,MH1H,,4,0.0,0.0,3.0,0.0088
+HO12_COD,original codificada,HO12_COD,,26,0.0,0.0,25.0,0.0063
+HO34_COD,original codificada,HO34_COD,,40,0.0,0.0,60.0,0.0159
+AM1,original codificada,AM1,,4,0.0,1.0,3.0,0.0454
+IN18,original codificada,IN18,,6,0.0,4.0,5.0,0.044
+AM2,original codificada,AM2,,3,0.0,2.0,2.0,0.0312
+AM3,original codificada,AM3,,7,0.0,0.0,6.0,0.0211
+AM4,original codificada,AM4,,3,0.0,1.0,2.0,0.0107
+AM5,original codificada,AM5,,7,0.0,0.0,6.0,0.0068
+AM6A,original codificada,AM6A,,2,0.0,0.0,1.0,0.0012
+AM6B,original codificada,AM6B,,2,0.0,0.0,1.0,0.003
+AM7,original codificada,AM7,,2,0.0,0.0,1.0,0.0221
+IN60,original codificada,IN60,,3,-1.0,-1.0,1.0,0.3021
+IN61,original codificada,IN61,,2,0.0,0.0,1.0,0.0027
+MD1,original codificada,MD1,,2,0.0,1.0,1.0,0.1389
+MD2,original codificada,MD2,,2,0.0,0.0,1.0,0.0018
+IN63,original codificada,IN63,,2,0.0,0.0,1.0,0.1589
+IN64,original codificada,IN64,,2,0.0,0.0,1.0,0.0528
+IN65,original codificada,IN65,,2,0.0,0.0,1.0,0.121
+IN66,original codificada,IN66,,2,0.0,0.0,1.0,0.0155
+PA1,original codificada,PA1,,3,0.0,0.0,2.0,0.115
+IN19,original codificada,IN19,,4,0.0,3.0,3.0,0.0211
+PA2,original codificada,PA2,,5,0.0,4.0,4.0,0.0338
+PA3,original codificada,PA3,,5,0.0,4.0,4.0,0.0478
+PA4,original codificada,PA4,,5,0.0,4.0,4.0,0.0447
+PA5,original codificada,PA5,,5,0.0,0.0,4.0,0.0814
+PA6,original codificada,PA6,,5,0.0,0.0,4.0,0.0762
+PA7_NAC,original codificada,PA7_NAC,,7,-1.0,0.0,5.0,0.2004
+PA8_NAC,original codificada,PA8_NAC,,7,-1.0,0.0,5.0,0.1205
+NT1,original codificada,NT1,,3,-1.0,-1.0,1.0,0.2347
+NT2,original codificada,NT2,,3,-1.0,-1.0,1.0,0.2376
+IN20,original codificada,IN20,,3,-1.0,-1.0,1.0,0.2375
+IN23,original codificada,IN23,,3,-1.0,-1.0,1.0,0.2626
+NT3,original codificada,NT3,,3,-1.0,-1.0,1.0,0.1298
+IN25,original codificada,IN25,,43,-1.0,-1.0,53.0,0.0888
+IN26,original codificada,IN26,,28,-1.0,-1.0,33.0,0.111
+IN27,original codificada,IN27,,7,-1.0,-1.0,5.0,0.1307
+IN28,original codificada,IN28,,3,-1.0,-1.0,1.0,0.2386
+UN1A,original codificada,UN1A,,3,0.0,1.0,2.0,0.0172
+UN1B,original codificada,UN1B,,3,0.0,1.0,2.0,0.016
+UN2A,original codificada,UN2A,,3,0.0,1.0,2.0,0.0298
+UN2B,original codificada,UN2B,,3,0.0,1.0,2.0,0.0176
+UN2C,original codificada,UN2C,,3,0.0,1.0,2.0,0.0452
+UN2D,original codificada,UN2D,,3,0.0,0.0,2.0,0.0031
+BM1,original codificada,BM1,,46,145.0,165.0,190.0,0.0484
+BM2,original codificada,BM2,,74,44.0,70.0,117.0,0.0217
+PE1,original codificada,PE1,,4,0.0,1.0,3.0,0.0586
+PE2,original codificada,PE2,,8,0.0,4.0,7.0,0.0259
+PE3,original codificada,PE3,,6,0.0,1.0,5.0,0.0194
+PE4,original codificada,PE4,,8,0.0,0.0,7.0,0.0086
+PE6,original codificada,PE6,,8,0.0,0.0,7.0,0.0471
+PE8,original codificada,PE8,,8,0.0,0.0,7.0,0.0395
+PE9,original codificada,PE9,,151,0.0,240.0,960.0,0.0496
+IN29,original codificada,IN29,,4,0.0,3.0,3.0,0.0061
+IN30,original codificada,IN30,,3,-1.0,1.0,1.0,0.003
+IN31,original codificada,IN31,,3,-1.0,1.0,1.0,0.0252
+IN32,original codificada,IN32,,3,-1.0,1.0,1.0,0.0104
+IN33,original codificada,IN33,,3,-1.0,1.0,1.0,0.0185
+IN34,original codificada,IN34,,3,-1.0,0.0,1.0,0.0062
+IN35,original codificada,IN35,,3,-1.0,1.0,1.0,0.0051
+IN36,original codificada,IN36,,3,-1.0,0.0,1.0,0.0064
+IN37,original codificada,IN37,,3,-1.0,0.0,1.0,0.0122
+IN38,original codificada,IN38,,3,-1.0,0.0,1.0,0.0368
+IN39,original codificada,IN39,,3,-1.0,0.0,1.0,0.0081
+IN40,original codificada,IN40,,3,-1.0,1.0,1.0,0.0057
+IN41,original codificada,IN41,,3,-1.0,0.0,1.0,0.0199
+IN42,original codificada,IN42,,3,-1.0,0.0,1.0,0.011
+DH1,original codificada,DH1,,5,0.0,4.0,4.0,0.0219
+DH2,original codificada,DH2,,7,0.0,2.0,6.0,0.0249
+DH3,original codificada,DH3,,5,0.0,3.0,4.0,0.0094
+DH4,original codificada,DH4,,7,0.0,0.0,6.0,0.0084
+DH5,original codificada,DH5,,5,0.0,0.0,4.0,0.0314
+DH6,original codificada,DH6,,5,0.0,1.0,4.0,0.0683
+IN68,original codificada,IN68,,5,0.0,3.0,4.0,0.0229
+IN69,original codificada,IN69,,5,0.0,2.0,4.0,0.007
+IN70,original codificada,IN70,,5,0.0,2.0,4.0,0.0147
+IN71,original codificada,IN71,,5,0.0,4.0,4.0,0.0084
+IN43,original codificada,IN43,,4,0.0,0.0,3.0,0.0525
+SK2,original codificada,SK2,,33,0.0,0.0,40.0,0.0222
+SK3,original codificada,SK3,,3,-1.0,0.0,1.0,0.0441
+IN47,original codificada,IN47,,49,-1.0,-1.0,78.0,0.0402
+SK6,original codificada,SK6,,4,0.0,0.0,3.0,0.0164
+SK5,original codificada,SK5,,5,0.0,0.0,4.0,0.0495
+AL1,original codificada,AL1,,9,0.0,3.0,8.0,0.0932
+AL2,original codificada,AL2,,5,0.0,0.0,4.0,0.0407
+AL6,original codificada,AL6,,9,0.0,0.0,8.0,0.0543
+IN50,original codificada,IN50,,7,1.0,5.0,7.0,0.0187
+IN51,original codificada,IN51,,7,1.0,5.0,7.0,0.0225
+IN52,original codificada,IN52,,7,1.0,5.0,7.0,0.0201
+IN53,original codificada,IN53,,7,1.0,5.0,7.0,0.0105
+IN54,original codificada,IN54,,7,1.0,5.0,7.0,0.0128
+SS1,original codificada,SS1,,4,0.0,2.0,3.0,0.0147
+SS2,original codificada,SS2,,5,-1.0,3.0,3.0,0.0128
+SS3,original codificada,SS3,,5,0.0,2.0,4.0,0.0102
+IC2,original codificada,IC2,,3,-1.0,-1.0,1.0,0.0106
+IC3,original codificada,IC3,,4,0.0,0.0,3.0,0.0122
+IN55,original codificada,IN55,,122,0.0,0.0,6.600414568867173,0.0073
+IN56,original codificada,IN56,,111,0.0,0.0,6.066803903653796,0.0033
+IN57,original codificada,IN57,,131,0.0,0.0,5.303304908059076,0.0188
+IN59,original codificada,IN59,,55,0.0,0.0,5.692721527296774,0.0068
+IN67,original codificada,IN67,,2,0.0,1.0,1.0,0.0021
+n_sem_resposta,nova,,Número de perguntas sem resposta no registo original,56,0.0,0.0,60.0,0.0
+n_nao_aplicavel,nova,,Número de perguntas não aplicáveis no registo original,66,29.0,66.0,98.0,0.1914
+ordem_agregado,nova,,Número de ordem do indivíduo no agregado (dois últimos dígitos de HHID),5,1.0,1.0,5.0,0.1454
+anos_desde_parto,nova,,Anos decorridos entre o último parto e a entrevista (−1 = não aplicável),41,-1.0,-1.0,40.0,0.2051
+tem_55_ou_mais,nova,,Módulo de cuidados pessoais e atividades domésticas aplicável (55 ou mais anos),2,0.0,1.0,1.0,0.6869
+modulo_reprodutivo,nova,,Módulo de saúde reprodutiva aplicável (mulheres até aos 55 anos),2,0.0,0.0,1.0,0.2333
+idade_minima_implicita,nova,,"Maior limite inferior da idade deduzido de IN47, IN45, IN4, IN2, anos desde o último parto + 12 e escolaridade concluída (0 = sem informação)",82,0.0,17.0,88.0,0.3526
+anos_como_fumador,nova,,Ex-fumadores: idade em que deixou de fumar menos idade de início (−1 = não aplicável),67,-1.0,-1.0,78.0,0.0525
+n_doencas_cronicas,nova,,Número de doenças crónicas (soma de CD1A a CD1P),14,0.0,2.0,13.0,0.1748
+n_doencas_cardiometabolicas,nova,,"Número de doenças cardiovasculares e metabólicas (CD1C, CD1D, CD1E, CD1F, CD1J, CD1P)",7,0.0,0.0,6.0,0.1882
+n_doencas_musculoesqueleticas,nova,,"Número de problemas músculo-esqueléticos (CD1G, CD1H, CD1I)",4,0.0,1.0,3.0,0.1139
+n_medicacoes,nova,,Número de tipos de medicação (IN63 a IN66),5,0.0,0.0,4.0,0.2111
+phq8,nova,,Índice de sintomas depressivos PHQ-8 (soma de MH1A a MH1H),25,0.0,2.0,24.0,0.0332
+satisfacao_vida,nova,,Escala de satisfação com a vida (soma de IN50 a IN54),32,4.0,25.0,35.0,0.0186
+dor,nova,,Índice de dor (PN1 + PN2),10,0.0,2.0,9.0,0.0612
+limitacoes_funcionais,nova,,"Soma dos níveis de dificuldade nas limitações funcionais (PL2, PL4 a PL9, IN8, IN9)",23,0.0,1.0,22.0,0.1908
+mobilidade,nova,,Dificuldade de locomoção (PL6 + PL7 + IN9),10,0.0,0.0,9.0,0.138
+dependencia_cuidados_pessoais,nova,,Soma dos níveis de dificuldade nos cuidados pessoais (−1 = menos de 55 anos),19,-1.0,0.0,18.0,0.7215
+dependencia_atividades_domesticas,nova,,Soma dos níveis de dificuldade nas atividades domésticas (−1 = menos de 55 anos),23,-1.0,0.0,21.0,0.7573
+n_atividades_que_nao_faz,nova,,Número de atividades domésticas que nunca tentou ou não precisa de fazer (−1 = menos de 55 anos),9,-1.0,0.0,7.0,0.6923
+saude_global,nova,,Módulo mínimo de saúde combinado (HS1 − HS3 − HS2),8,-3.0,2.0,4.0,0.1983
+IMC,nova,,Índice de massa corporal (peso / altura²),1950,15.224913494809691,25.806451612903224,50.43638436910662,0.0652
+gravidade_acidente,nova,,0 = sem acidente; 1 = sem intervenção; 2 = médico ou enfermeiro; 3 = hospital; 4 = internamento,5,0.0,0.0,4.0,0.0055
+n_necessidades_nao_satisfeitas,nova,,Número de necessidades de cuidados de saúde não satisfeitas ou adiadas (UN1A a UN2D),7,0.0,0.0,6.0,0.0098
+n_rastreios_recentes,nova,,"Número de medições (tensão, colesterol, glicemia) feitas nos últimos 12 meses",4,0.0,3.0,3.0,0.0517
+bebidas_por_semana,nova,,Estimativa de bebidas alcoólicas por semana (AL2 × AL3 + AL4 × AL5),75,0.0,0.0,112.0,0.0559
+n_alimentos_dia_anterior,nova,,Número de tipos de alimento consumidos nas refeições do dia anterior (IN30 a IN42),14,0.0,6.0,13.0,0.0197
+dias_atividade_fisica,nova,,"Soma dos dias por semana a andar a pé, de bicicleta, em desporto e em fortalecimento muscular",28,0.0,5.0,28.0,0.0386
+n_coberturas_seguro,nova,,Número de coberturas do seguro de saúde (IN7b a IN7h),8,0.0,0.0,7.0,0.0232
+tem_subsistema,nova,,"Beneficia de um subsistema de saúde (ADSE, SAMS, ADM, SAD ou outro)",2,0.0,0.0,1.0,0.0106
+adultos_no_agregado,nova,,Pessoas do agregado com 14 ou mais anos (HHNBPERS_COD − HHNBPERS_0_13_COD),7,1.0,2.0,7.0,0.1013
+proporcao_ativos,nova,,Proporção de pessoas ativas entre as ativas e inativas do agregado,15,0.0,0.5,1.0,0.3418
+outros_no_agregado,nova,,Pessoas do agregado não contadas como ativas nem inativas,6,0.0,1.0,5.0,0.3121
+nascido_no_estrangeiro,nova,,Nasceu fora de Portugal,2,0.0,0.0,1.0,0.0158
+pais_nascidos_no_estrangeiro,nova,,"Número de progenitores nascidos fora de Portugal (0, 1 ou 2)",3,0.0,0.0,2.0,0.0174
+nacionalidade_estrangeira,nova,,Nacionalidade principal não portuguesa,2,0.0,0.0,1.0,0.0077
+REGION__Alentejo,one-hot,REGION,REGION = Alentejo,2,0.0,0.0,1.0,0.0042
+REGION__Algarve,one-hot,REGION,REGION = Algarve,2,0.0,0.0,1.0,0.001
+REGION__Centro__PT,one-hot,REGION,REGION = Centro (PT),2,0.0,0.0,1.0,0.0037
+REGION__Lisboa,one-hot,REGION,REGION = Lisboa,2,0.0,0.0,1.0,0.0018
+REGION__Norte,one-hot,REGION,REGION = Norte,2,0.0,0.0,1.0,0.0013
+REGION__Região_Autónoma_da_Madeira,one-hot,REGION,REGION = Região Autónoma da Madeira,2,0.0,0.0,1.0,0.0022
+REGION__Região_Autónoma_dos_Açores,one-hot,REGION,REGION = Região Autónoma dos Açores,2,0.0,0.0,1.0,0.0051
+MARSTALEGAL__Casado,one-hot,MARSTALEGAL,MARSTALEGAL = Casado,2,0.0,0.0,1.0,0.0771
+MARSTALEGAL__Divorciado,one-hot,MARSTALEGAL,MARSTALEGAL = Divorciado,2,0.0,0.0,1.0,0.0262
+MARSTALEGAL__Solteiro,one-hot,MARSTALEGAL,MARSTALEGAL = Solteiro,2,0.0,0.0,1.0,0.1852
+MARSTALEGAL__Viúvo,one-hot,MARSTALEGAL,MARSTALEGAL = Viúvo,2,0.0,0.0,1.0,0.1276
+MAINSTAT__Aluno__estudante__ou_em_estágio_curricular,one-hot,MAINSTAT,"MAINSTAT = Aluno, estudante, ou em estágio curricular",2,0.0,0.0,1.0,0.141
+MAINSTAT__Desempregado,one-hot,MAINSTAT,MAINSTAT = Desempregado,2,0.0,0.0,1.0,0.0297
+MAINSTAT__Incapacitado_permanente_para_o_trabalho,one-hot,MAINSTAT,MAINSTAT = Incapacitado permanente para o trabalho,2,0.0,0.0,1.0,0.0057
+MAINSTAT__Ocupa_se_de_tarefas_domésticas,one-hot,MAINSTAT,MAINSTAT = Ocupa-se de tarefas domésticas,2,0.0,0.0,1.0,0.0111
+MAINSTAT__Outra_situação_de_inatividade,one-hot,MAINSTAT,MAINSTAT = Outra situação de inatividade,2,0.0,0.0,1.0,0.0015
+MAINSTAT__Reformado__com_reforma_antecipada_ou_cessou_a_at,one-hot,MAINSTAT,"MAINSTAT = Reformado, com reforma antecipada ou cessou a atividade",2,0.0,0.0,1.0,0.4062
+MAINSTAT__Tem_um_emprego_ou_trabalho__inc__trabalhador_fam,one-hot,MAINSTAT,MAINSTAT = Tem um emprego ou trabalho (inc. trabalhador familiar não remunerado e em estágio profissional),2,0.0,0.0,1.0,0.3018
+JOBSTAT_COD__Trabalhador_por_conta_de_outrem_com_contrato_sem,one-hot,JOBSTAT_COD,JOBSTAT_COD = Trabalhador por conta de outrem com contrato sem termo,2,0.0,0.0,1.0,0.1911
+JOBSTAT_COD__Trabalhador_por_conta_de_outrem_com_trabalho_tem,one-hot,JOBSTAT_COD,JOBSTAT_COD = Trabalhador por conta de outrem com trabalho temporário ou a termo,2,0.0,0.0,1.0,0.0438
+JOBSTAT_COD__Trabalhador_por_conta_própria,one-hot,JOBSTAT_COD,JOBSTAT_COD = Trabalhador por conta própria,2,0.0,0.0,1.0,0.0259
+JOBISCO_COD__Agricultores_e_trabalhadores_qualificados_da_agr,one-hot,JOBISCO_COD,"JOBISCO_COD = Agricultores e trabalhadores qualificados da agricultura, da pesca e da floresta",2,0.0,0.0,1.0,0.0056
+JOBISCO_COD__Especialistas_das_actividades_intelectuais_e_cie,one-hot,JOBISCO_COD,JOBISCO_COD = Especialistas das actividades intelectuais e científicas,2,0.0,0.0,1.0,0.0382
+JOBISCO_COD__Operadores_de_instalações_e_máquinas_e_trabalhad,one-hot,JOBISCO_COD,JOBISCO_COD = Operadores de instalações e máquinas e trabalhadores da montagem,2,0.0,0.0,1.0,0.0135
+JOBISCO_COD__Pessoal_administrativo,one-hot,JOBISCO_COD,JOBISCO_COD = Pessoal administrativo,2,0.0,0.0,1.0,0.0164
+JOBISCO_COD__Representantes_do_poder_legislativo_e_de_órgãos_,one-hot,JOBISCO_COD,"JOBISCO_COD = Representantes do poder legislativo e de órgãos executivos, dirigentes, directores e gestores executivos",2,0.0,0.0,1.0,0.0121
+JOBISCO_COD__Trabalhadores_dos_serviços_pessoais__de_protecçã,one-hot,JOBISCO_COD,"JOBISCO_COD = Trabalhadores dos serviços pessoais, de protecção e segurança e vendedores",2,0.0,0.0,1.0,0.0412
+JOBISCO_COD__Trabalhadores_não_qualificados,one-hot,JOBISCO_COD,JOBISCO_COD = Trabalhadores não qualificados,2,0.0,0.0,1.0,0.0254
+JOBISCO_COD__Trabalhadores_qualificados_da_indústria__constru,one-hot,JOBISCO_COD,"JOBISCO_COD = Trabalhadores qualificados da indústria, construção e artífices",2,0.0,0.0,1.0,0.025
+JOBISCO_COD__Técnicos_e_profissões_de_nível_intermédio,one-hot,JOBISCO_COD,JOBISCO_COD = Técnicos e profissões de nível intermédio,2,0.0,0.0,1.0,0.0211
+LOCNACE_COD__Administração_Pública_e_Defesa__Segurança_Social,one-hot,LOCNACE_COD,LOCNACE_COD = Administração Pública e Defesa; Segurança Social Obrigatória,2,0.0,0.0,1.0,0.018
+LOCNACE_COD__Agricultura__produção_animal__caça__floresta_e_p,one-hot,LOCNACE_COD,"LOCNACE_COD = Agricultura, produção animal, caça, floresta e pesca",2,0.0,0.0,1.0,0.0074
+LOCNACE_COD__Alojamento__restauração_e_similares,one-hot,LOCNACE_COD,"LOCNACE_COD = Alojamento, restauração e similares",2,0.0,0.0,1.0,0.0185
+LOCNACE_COD__Atividades_artísticas__Outras_atividades_de_serv,one-hot,LOCNACE_COD,"LOCNACE_COD = Atividades artísticas, Outras atividades de serviços, domésticas, organismos internacionais",2,0.0,0.0,1.0,0.0107
+LOCNACE_COD__Atividades_de_informação_e_de_comunicação,one-hot,LOCNACE_COD,LOCNACE_COD = Atividades de informação e de comunicação,2,0.0,0.0,1.0,0.0043
+LOCNACE_COD__Atividades_de_saúde_humana_e_apoio_social,one-hot,LOCNACE_COD,LOCNACE_COD = Atividades de saúde humana e apoio social,2,0.0,0.0,1.0,0.0213
+LOCNACE_COD__Atividades_financeiras_e_de_seguros,one-hot,LOCNACE_COD,LOCNACE_COD = Atividades financeiras e de seguros,2,0.0,0.0,1.0,0.0048
+LOCNACE_COD__Atividades_imobiliárias__de_consultoria__científ,one-hot,LOCNACE_COD,"LOCNACE_COD = Atividades imobiliárias, de consultoria, científicas, administrativas e serviços de apoio",2,0.0,0.0,1.0,0.0181
+LOCNACE_COD__Comércio_por_grosso_e_a_retalho__reparação_de_ve,one-hot,LOCNACE_COD,LOCNACE_COD = Comércio por grosso e a retalho; reparação de veículos automóveis e motociclos,2,0.0,0.0,1.0,0.027
+LOCNACE_COD__Construção,one-hot,LOCNACE_COD,LOCNACE_COD = Construção,2,0.0,0.0,1.0,0.0149
+LOCNACE_COD__Educação,one-hot,LOCNACE_COD,LOCNACE_COD = Educação,2,0.0,0.0,1.0,0.0243
+LOCNACE_COD__Indústria_extrativa__transformadora__produção_el,one-hot,LOCNACE_COD,"LOCNACE_COD = Indústria extrativa, transformadora, produção eletricidade, gás, distribuição água",2,0.0,0.0,1.0,0.0262
+LOCNACE_COD__Transportes_e_armazenagem,one-hot,LOCNACE_COD,LOCNACE_COD = Transportes e armazenagem,2,0.0,0.0,1.0,0.0081
+HHTYPE__Agregado_unipessoal,one-hot,HHTYPE,HHTYPE = Agregado unipessoal,2,0.0,0.0,1.0,0.0448
+HHTYPE__Casal_com_pelo_menos_um_filho_menos_de__25_anos,one-hot,HHTYPE,HHTYPE = Casal com pelo menos um filho < 25 anos,2,0.0,0.0,1.0,0.1579
+HHTYPE__Casal_com_todos_os_filhos_pelo_menos__25_anos,one-hot,HHTYPE,HHTYPE = Casal com todos os filhos >= 25 anos,2,0.0,0.0,1.0,0.0138
+HHTYPE__Casal_sem_filhos,one-hot,HHTYPE,HHTYPE = Casal sem filhos,2,0.0,0.0,1.0,0.0797
+HHTYPE__Outro_tipo_de_agregado,one-hot,HHTYPE,HHTYPE = Outro tipo de agregado,2,0.0,0.0,1.0,0.0038
+HHTYPE__Pai_ou_mãe_com_pelo_menos_um_filho_menos_de__25_,one-hot,HHTYPE,HHTYPE = Pai ou mãe com pelo menos um filho < 25 anos,2,0.0,0.0,1.0,0.0367
+HHTYPE__Pai_ou_mãe_com_todos_os_filhos_pelo_menos__25_an,one-hot,HHTYPE,HHTYPE = Pai ou mãe com todos os filhos >= 25 anos,2,0.0,0.0,1.0,0.0041
+IN16__Aplicação_de_selantes_de_fissura,one-hot,IN16,IN16 = Aplicação de selantes de fissura,2,0.0,0.0,1.0,0.0011
+IN16__Extração_de_um_dente,one-hot,IN16,IN16 = Extração de um dente,2,0.0,0.0,1.0,0.0014
+IN16__Fazer_uma_prótese_dentária_fixa_ou_removível,one-hot,IN16,IN16 = Fazer uma prótese dentária fixa ou removível,2,0.0,0.0,1.0,0.0065
+IN16__Higienização,one-hot,IN16,IN16 = Higienização,2,0.0,0.0,1.0,0.0184
+IN16__Não_aplicável,one-hot,IN16,IN16 = Não aplicável,2,0.0,1.0,1.0,0.0426
+IN16__Ortodontia,one-hot,IN16,IN16 = Ortodontia,2,0.0,0.0,1.0,0.0129
+IN16__Outra_razão,one-hot,IN16,IN16 = Outra razão,2,0.0,0.0,1.0,0.001
+IN16__Sentiu_dores_ou_outra_situação_de_urgência,one-hot,IN16,IN16 = Sentiu dores ou outra situação de urgência,2,0.0,0.0,1.0,0.002
+IN16__Tratamento_de_um_dente,one-hot,IN16,IN16 = Tratamento de um dente,2,0.0,0.0,1.0,0.0054
+IN16__Vigilância___Rotina,one-hot,IN16,IN16 = Vigilância / Rotina,2,0.0,0.0,1.0,0.0152
+IN17__Outra,one-hot,IN17,IN17 = Outra,2,0.0,0.0,1.0,0.001
+IN17__Por_outra_razão,one-hot,IN17,IN17 = Por outra razão,2,0.0,0.0,1.0,0.0046
+IN17__Porque_não_precisou,one-hot,IN17,IN17 = Porque não precisou,2,0.0,0.0,1.0,0.0233
+IN17__Porque_é_muito_caro,one-hot,IN17,IN17 = Porque é muito caro,2,0.0,0.0,1.0,0.0056
+IN21__DIU__Dispositivo_intrauterino,one-hot,IN21,IN21 = DIU (Dispositivo intrauterino),2,0.0,0.0,1.0,0.0147
+IN21__Implante,one-hot,IN21,IN21 = Implante,2,0.0,0.0,1.0,0.0068
+IN21__Outra,one-hot,IN21,IN21 = Outra,2,0.0,0.0,1.0,0.0073
+IN21__Preservativo_masculino,one-hot,IN21,IN21 = Preservativo masculino,2,0.0,0.0,1.0,0.0135
+IN21__Pílula,one-hot,IN21,IN21 = Pílula,2,0.0,0.0,1.0,0.0682
+IN22__Está_na_menopausa,one-hot,IN22,IN22 = Está na menopausa,2,0.0,0.0,1.0,0.0383
+IN22__Não_tem_atividade_sexual_atualmente,one-hot,IN22,IN22 = Não tem atividade sexual atualmente,2,0.0,0.0,1.0,0.0383
+IN22__Outro_motivo,one-hot,IN22,IN22 = Outro motivo,2,0.0,0.0,1.0,0.03
+IN22__Por_razões_de_saúde,one-hot,IN22,IN22 = Por razões de saúde,2,0.0,0.0,1.0,0.0049
+IN22__Quer_engravidar,one-hot,IN22,IN22 = Quer engravidar,2,0.0,0.0,1.0,0.007
+IN44__Cigarros_em_maço,one-hot,IN44,IN44 = Cigarros em maço,2,0.0,0.0,1.0,0.0351
+IN44__Cigarros_enrolados_à_mão,one-hot,IN44,IN44 = Cigarros enrolados à mão,2,0.0,0.0,1.0,0.0051
+IN44__Não_aplicável,one-hot,IN44,IN44 = Não aplicável,2,0.0,1.0,1.0,0.0429
+IN44__Tabaco_aquecido,one-hot,IN44,IN44 = Tabaco aquecido,2,0.0,0.0,1.0,0.0036
+IN49__Em_casa,one-hot,IN49,IN49 = Em casa,2,0.0,0.0,1.0,0.0024
+IN49__Em_locais_de_lazer,one-hot,IN49,IN49 = Em locais de lazer,2,0.0,0.0,1.0,0.0043
+IN49__No_local_de_trabalho,one-hot,IN49,IN49 = No local de trabalho,2,0.0,0.0,1.0,0.0074
+IN49__Não_aplicável,one-hot,IN49,IN49 = Não aplicável,2,0.0,1.0,1.0,0.0121
+IN49__Outra,one-hot,IN49,IN49 = Outra,2,0.0,0.0,1.0,0.004
+IN14__Acidente_de_trabalho__excluindo_acidente_de_viaç,one-hot,IN14,"IN14 = Acidente de trabalho, excluindo acidente de viação em trabalho",2,0.0,0.0,1.0,0.0017
+IN14__Acidente_doméstico,one-hot,IN14,IN14 = Acidente doméstico,2,0.0,0.0,1.0,0.0037
+IN14__Doença_profissional_notificada_por_médico,one-hot,IN14,IN14 = Doença profissional notificada por médico,2,0.0,0.0,1.0,0.0021
+IN14__Doença__exceto_doença_profissional,one-hot,IN14,"IN14 = Doença, exceto doença profissional",2,0.0,0.0,1.0,0.0701
+IN14__Não_aplicável,one-hot,IN14,IN14 = Não aplicável,2,0.0,1.0,1.0,0.098
+IN14__Outra,one-hot,IN14,IN14 = Outra,2,0.0,0.0,1.0,0.0013
+IN14__Outro_motivo,one-hot,IN14,IN14 = Outro motivo,2,0.0,0.0,1.0,0.0072
