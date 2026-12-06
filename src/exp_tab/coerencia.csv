@@ -1,0 +1,24 @@
+﻿regra,n_registos,pct_registos
+Idade de início do tabaco (IN47) superior à idade máxima da faixa,0,0.0
+Idade em que deixou de fumar (IN45) superior à idade máxima da faixa,0,0.0
+Deixou de fumar (IN45) antes de começar (IN47),11,0.1
+Anos de residência em Portugal (IN4) superiores à idade máxima da faixa,0,0.0
+Anos fora (IN2) + anos desde o regresso (IN3) superiores à idade máxima,16,0.146
+Idade no último parto inferior a 12 anos (idade máxima − anos desde o parto),2,0.018
+Idade no último parto superior a 55 anos (idade mínima − anos desde o parto),0,0.0
+Reformado (MAINSTAT) com menos de 40 anos,1,0.009
+Estudante (MAINSTAT) com 50 ou mais anos,8,0.073
+Empregado (MAINSTAT) com 80 ou mais anos,3,0.027
+Viúvo ou divorciado com menos de 20 anos,4,0.036
+Casado com 15-17 anos,1,0.009
+Ensino superior concluído com menos de 20 anos,2,0.018
+Doutoramento com menos de 25 anos,1,0.009
+Já teve filhos (IN23) com 15-17 anos,1,0.009
+'Está na menopausa' (IN22) com menos de 35 anos,3,0.027
+Mais crianças (0-13) do que pessoas no agregado,0,0.0
+Ativos + inativos superiores ao n.º de pessoas do agregado,0,0.0
+Tempo sentado (PE9) igual ou superior a 18 horas por dia,87,0.794
+IMC inferior a 15 ou superior a 50,7,0.064
+Saúde 'Muito bom' (HS1) com 4 ou mais doenças crónicas,19,0.173
+'Nada limitado' (HS3) e não consegue andar 500 m (PL6),13,0.119
+Sem hipertensão (CD1E = Não) e toma medicação para hipertensão (IN63 = Sim),419,3.822

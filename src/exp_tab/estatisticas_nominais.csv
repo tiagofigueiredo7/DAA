@@ -1,0 +1,32 @@
+﻿coluna,n_categorias,moda,pct_moda,entropia_normalizada,n_categorias_raras
+COUNTRY,1,PT,100.0,0.0,0
+NUTS1,3,Continente,73.82,0.69,0
+REGION,7,Centro (PT),21.12,0.98,0
+NUTS2_AG,7,Centro,18.01,0.99,0
+BIRTHPLACE_COD,4,Autóctone (PT),92.6,0.22,1
+CITIZEN_COD,4,Nacional (PT),97.67,0.09,2
+BIRTHPLACEFATH_COD,4,Autóctone (PT),94.88,0.17,2
+BIRTHPLACEMOTH_COD,4,Autóctone (PT),94.71,0.17,2
+MARSTALEGAL,5,Casado,48.89,0.77,1
+MAINSTAT,9,Tem um emprego ou trabalho (inc. trabalhador familiar não remunerado e em estágio profissional),44.24,0.62,3
+JOBSTAT_COD,5,Não aplicável,55.76,0.65,1
+JOBISCO_COD,12,Não aplicável,55.76,0.66,2
+LOCNACE_COD,15,Não aplicável,55.76,0.66,2
+HHTYPE,7,Casal sem filhos,28.52,0.86,0
+IN5,8,Não aplicável,80.37,0.34,3
+IN16,11,(vazio),51.1,0.68,3
+IN17,7,Não aplicável,49.29,0.63,3
+IN62,8,Não aplicável,99.0,0.03,7
+IN21,12,Não aplicável,87.97,0.21,8
+IN22,8,Não aplicável,87.79,0.27,4
+UN1A,4,Não,59.07,0.7,1
+UN1B,4,Não,79.47,0.46,1
+UN2A,4,Precisou e satisfez essa necessidade,55.9,0.69,1
+UN2B,4,Não houve necessidade,42.13,0.78,1
+UN2C,4,Precisou e satisfez essa necessidade,65.46,0.6,1
+UN2D,4,Não houve necessidade,89.69,0.3,1
+IN44,9,Não aplicável,83.87,0.25,6
+IN49,7,Não aplicável,93.85,0.16,3
+IN11,5,Não aplicável,96.38,0.12,3
+IN13,4,Não aplicável,99.94,0.0,3
+IN14,12,Não aplicável,52.27,0.51,7
