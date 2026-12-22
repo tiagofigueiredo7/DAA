@@ -1,0 +1,15 @@
+﻿coluna,limite_inferior,limite_superior,criterio,n_alterados_treino,n_alterados_teste,maximo_antes,maximo_depois
+PE9,0.0,960.0,domínio: 16 horas por dia,102,25,1440.0,960.0
+BM1,145.0,190.0,"percentis 0,5 e 99,5 do treino",84,29,205.0,190.0
+BM2,44.0,117.0,"percentis 0,5 e 99,5 do treino",97,21,150.0,117.0
+IN47,8.0,,domínio: mínimo de 8 anos,11,3,78.0,78.0
+PE7,,1080.0,percentil 99 dos valores positivos do treino,26,10,1800.0,1080.0
+SK2,,40.0,percentil 99 dos valores positivos do treino,4,4,60.0,40.0
+AM3,,6.0,percentil 99 dos valores positivos do treino,23,4,12.0,6.0
+AM5,,6.0,percentil 99 dos valores positivos do treino,21,12,20.0,6.0
+DH2,,6.0,percentil 99 dos valores positivos do treino,34,12,20.0,6.0
+DH4,,6.0,percentil 99 dos valores positivos do treino,35,11,20.0,6.0
+IN55,,734.4000000000005,percentil 99 dos valores positivos do treino,20,7,7000.0,734.4000000000005
+IN56,,430.2999999999997,percentil 99 dos valores positivos do treino,10,5,1500.0,430.2999999999997
+IN57,,200.0,percentil 99 dos valores positivos do treino,33,18,1580.0,200.0
+IN59,,295.69999999999936,percentil 99 dos valores positivos do treino,9,6,8000.0,295.69999999999936

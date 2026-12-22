@@ -1,0 +1,11 @@
+﻿,n_colunas
+Features originais,236
+Novas features criadas,41
+Colunas removidas na secção 9,37
+Nominais convertidas em one-hot,14
+Colunas one-hot geradas,100
+Antes da seleção,326
+Removidas: quase constantes,4
+Removidas: duplicadas,0
+Removidas: muito correlacionadas,20
+Features finais,302

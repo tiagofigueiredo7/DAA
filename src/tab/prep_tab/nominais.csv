@@ -1,0 +1,15 @@
+﻿coluna,n_em_falta_treino,n_categorias_antes,n_categorias_depois,categorias_agrupadas,n_registos_teste_com_categoria_nova
+REGION,0,7,7,,0
+MARSTALEGAL,35,4,4,,0
+MAINSTAT,19,8,8,Presta serviço cívico ou comunitário (obrigatório),0
+JOBSTAT_COD,4,4,4,,0
+JOBISCO_COD,86,11,11,Profissões das Forças Armadas,0
+LOCNACE_COD,151,14,14,,0
+HHTYPE,0,7,7,,0
+IN16,14,10,10,,0
+IN17,25,6,5,Porque é difícil marcar uma consulta; Porque não há dentista na localidade onde mora,0
+IN21,7,11,6,Laqueação de trompas ou Vasectomia; Anel; Coito interrompido; Outro método; Adesivo contracetivo; Diafragma,1
+IN22,63,7,7,Está a amamentar,0
+IN44,1,8,5,Cigarrilhas; Outro tipo; Charutos; Tabaco de cachimbo,0
+IN49,3,6,5,Noutros locais; No automóvel,0
+IN14,307,11,7,"Acidente de viação, excluindo acidente de trabalho; Acidente em atividades de lazer; Acidente de viação em tra",0
