@@ -1,5 +1,0 @@
-﻿modelo,classe_mais_provavel,fatores_no_proprio_conjunto,fatores_aninhado,ganho_real
-Random Forest,0.4697,0.4832,0.477,0.0073
-XGBoost multiclasse,0.4899,0.493,0.485,-0.0049
-XGBoost ordinal,0.5002,0.5059,0.4974,-0.0028
-Stacking,0.5055,0.5133,0.5061,0.0006

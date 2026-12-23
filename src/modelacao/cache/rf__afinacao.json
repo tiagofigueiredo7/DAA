@@ -1,8 +1,0 @@
-{
-  "assinatura": "5f72ea0652ba57d1",
-  "modelo": "RandomForestClassifier",
-  "particoes": "afinacao",
-  "pesos": "nenhum",
-  "tempo_s": 124.0,
-  "data": "2026-12-21T20:17:17"
-}
