@@ -1,0 +1,8 @@
+{
+  "assinatura": "92a4b24d7113a21b",
+  "modelo": "XGBClassifier",
+  "particoes": "afinacao",
+  "pesos": "raiz quadrada",
+  "tempo_s": 30.2,
+  "data": "2026-12-21T20:54:20"
+}

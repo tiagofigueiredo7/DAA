@@ -1,0 +1,8 @@
+{
+  "assinatura": "31634482c6271a38",
+  "modelo": "RandomForestClassifier",
+  "particoes": "afinacao",
+  "pesos": "nenhum",
+  "tempo_s": 2.8,
+  "data": "2026-12-21T20:05:26"
+}
