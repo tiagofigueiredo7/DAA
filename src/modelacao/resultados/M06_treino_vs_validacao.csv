@@ -1,0 +1,4 @@
+﻿,macro_f1_treino,macro_f1_validacao,diferenca
+Random Forest,0.9825,0.465,0.5175
+XGBoost multiclasse,0.9349,0.4828,0.4521
+XGBoost ordinal,0.816,0.506,0.31

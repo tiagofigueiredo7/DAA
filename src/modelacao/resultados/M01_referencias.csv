@@ -1,0 +1,7 @@
+﻿,macro_f1,exatidao,log_loss,erro_medio_classes,pct_ate_1_classe,dp_macro_f1_particoes
+Classe mais frequente,0.0111,0.0971,2.6694,3.171,28.4891,0.0
+Árvore de decisão (PL2),0.3722,0.3787,22.393,0.9936,76.1478,0.003
+Árvore de decisão com poda (PL5),0.4251,0.4297,2.4347,0.8506,81.3152,0.0012
+Regressão logística (PL4),0.4336,0.4499,1.4479,0.7789,84.1504,0.0104
+Random Forest por omissão,0.4428,0.4668,1.3141,0.7568,84.2967,0.0071
+XGBoost por omissão,0.4661,0.4757,1.3308,0.7206,85.3485,0.0108
