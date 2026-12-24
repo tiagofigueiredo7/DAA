@@ -224,3 +224,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Previsões intermédias da modelação (recriadas pelos notebooks)
+src/cache_modelos/
