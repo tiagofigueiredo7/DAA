@@ -1,0 +1,4 @@
+﻿,macro_f1,exatidao,log_loss,erro_medio_classes,pct_ate_1_classe,dp_macro_f1_particoes
+Random Forest,0.4697,0.4778,1.2356,0.742,84.8637,0.007
+XGBoost,0.4866,0.4941,1.1713,0.6912,86.0984,0.0074
+XGBoost ordinal,0.5002,0.5051,1.2903,0.6449,88.1288,0.0095

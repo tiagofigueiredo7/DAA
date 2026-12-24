@@ -1,0 +1,12 @@
+﻿experiencia,variante,macro_f1,diferenca_media,erro_padrao,n_particoes_melhor,adotar
+E5,+ XGBoost ordinal com pesos,0.5043,0.0004,0.0017,2,False
+E4,+ classe esperada,0.5041,0.0002,0.0002,3,False
+E6,+ regressão,0.5039,-0.0,0.0001,3,False
+E4,+ classe esperada + P(≥55),0.5038,-0.0001,0.0005,3,False
+E3,+ regressão logística ordinal + Random Forest ordinal,0.504,-0.0001,0.0023,2,False
+E3,+ regressão logística ordinal,0.5035,-0.0003,0.0029,2,False
+E5,XGBoost ordinal com pesos em vez do ordinal,0.5033,-0.0005,0.0028,3,False
+E2,+ regressão logística,0.5013,-0.0026,0.0014,1,False
+E2,+ regressão logística + MLP,0.5003,-0.0036,0.0026,1,False
+E3,+ Random Forest ordinal,0.5001,-0.004,0.0026,2,False
+E2,+ MLP,0.4998,-0.0041,0.0029,2,False

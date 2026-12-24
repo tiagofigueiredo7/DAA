@@ -1,0 +1,54 @@
+{
+  "random_forest": {
+    "params": {
+      "max_features": 0.25,
+      "min_samples_leaf": 2,
+      "max_depth": null,
+      "max_samples": 0.6,
+      "criterion": "gini",
+      "class_weight": "balanced"
+    },
+    "n_estimators": 500
+  },
+  "xgboost": {
+    "params": {
+      "learning_rate": 0.1,
+      "max_depth": 4,
+      "min_child_weight": 1,
+      "subsample": 0.8,
+      "colsample_bytree": 0.5
+    },
+    "n_estimators": 184,
+    "pesos": "raiz quadrada"
+  },
+  "xgboost_ordinal": {
+    "params": {
+      "learning_rate": 0.1,
+      "max_depth": 4,
+      "min_child_weight": 5,
+      "subsample": 0.8,
+      "colsample_bytree": 0.5
+    },
+    "n_estimators": [
+      57,
+      73,
+      152,
+      193,
+      172,
+      200,
+      196,
+      140,
+      90,
+      115,
+      163,
+      139,
+      110,
+      93,
+      65
+    ]
+  },
+  "stacking": {
+    "C": 0.01,
+    "class_weight": "balanced"
+  }
+}
