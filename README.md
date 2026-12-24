@@ -1,18 +1,28 @@
 # DAA
 Projeto de grupo realizado na UC de DAA
-## Modelação
 
-Os notebooks de modelação estão em `src/modelacao/` e leem os ficheiros produzidos pela preparação (`src/dataset_train_preparado.csv` e `src/dataset_test_preparado.csv`), sem os alterar.
+## Como reproduzir
+
+Os notebooks estão em `src/` e devem ser corridos a partir dessa pasta, por esta ordem:
 
 | Notebook | Conteúdo |
 |---|---|
-| `M01_referencias_validacao` | esquema de validação e modelos de referência |
-| `M02_random_forest` | afinação da Random Forest |
-| `M03_xgboost` | afinação do XGBoost multiclasse |
-| `M04_xgboost_ordinal` | XGBoost ordinal (15 classificadores binários) |
-| `M05_stacking` | Stacking e regra de decisão |
-| `M06_confirmacao_analise` | resultados nas partições de confirmação |
-| `M07_experiencias` | experiências adicionais |
-| `M08_submissao` | treino final e submissões para o Kaggle |
+| `nb_exploracao_dataset` | exploração do dataset |
+| `nb_preparacao_dataset` | preparação; gera `datasets/dataset_train_preparado.csv` e `datasets/dataset_test_preparado.csv` |
+| `nb_modelos_afinacao` | modelos de referência e afinação da Random Forest, do XGBoost e do XGBoost ordinal |
+| `nb_modelos_stacking` | Stacking, regra de decisão e avaliação final nas partições de confirmação |
+| `nb_modelos_experiencias` | variantes do Stacking testadas para tentar melhorar o resultado |
+| `nb_submissao` | treino final e ficheiros de submissão para o Kaggle |
 
-Para reproduzir: correr `nb_preparacao_dataset.ipynb` (se os CSV preparados não existirem) e depois M01 a M08, por ordem, a partir da pasta `src/modelacao/`. Requer `scikit-learn`, `xgboost`, `pandas`, `matplotlib` e `seaborn`. Mais detalhes em `src/modelacao/README_modelacao.md`.
+Os notebooks de modelação usam as funções de `src/funcoes_modelos.py`. A configuração escolhida na afinação fica em `src/tab/mod_tab/config_modelos.json` e as previsões intermédias em `src/cache_modelos/` (não incluída no repositório; é recriada ao correr os notebooks).
+
+As versões das bibliotecas estão em `requirements.txt` (`pip install -r requirements.txt`). Os resultados do XGBoost podem mudar ligeiramente com outra versão.
+
+## Estrutura de `src/`
+
+| Pasta | Conteúdo |
+|---|---|
+| `datasets/` | dados originais e preparados |
+| `tab/exp_tab`, `tab/prep_tab`, `tab/mod_tab` | tabelas da exploração, da preparação e da modelação |
+| `imgs/exp_imgs`, `imgs/mod_imgs` | figuras da exploração e da modelação |
+| `submissoes/` | ficheiros de submissão para o Kaggle |
