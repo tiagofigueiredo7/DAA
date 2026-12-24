@@ -1,6 +1,6 @@
 ﻿configuracao,macro_f1,exatidao,log_loss,erro_medio_classes,pct_ate_1_classe,dp_macro_f1_particoes,iteracoes_total
-"max_depth=4, learning_rate=0.1",0.5006,0.5048,1.276,0.6446,88.1654,0.0038,1958
-"max_depth=3, learning_rate=0.1",0.499,0.5047,1.2489,0.6419,88.4397,0.0183,2574
-"max_depth=6, learning_rate=0.1",0.4991,0.5044,1.3036,0.6404,88.4489,0.0105,1488
-"max_depth=4, learning_rate=0.1, gamma=1",0.5005,0.5048,1.2679,0.6439,88.33,0.0062,2004
-"max_depth=4, learning_rate=0.05",0.5002,0.508,1.2069,0.6365,88.7415,0.0088,3833
+"max_depth=4, learning_rate=0.1",0.4965,0.5038,1.2711,0.6434,88.3666,0.0102,1956
+"max_depth=3, learning_rate=0.1",0.4955,0.5022,1.2592,0.643,88.5129,0.0121,2543
+"max_depth=6, learning_rate=0.1",0.501,0.5081,1.2857,0.6346,88.705,0.0061,1529
+"max_depth=4, learning_rate=0.1, gamma=1",0.4963,0.5034,1.2703,0.6427,88.4672,0.0095,1984
+"max_depth=4, learning_rate=0.05",0.5015,0.5069,1.2138,0.6354,88.6867,0.0144,3816

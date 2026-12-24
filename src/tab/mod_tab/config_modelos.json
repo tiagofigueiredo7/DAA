@@ -14,37 +14,37 @@
     "params": {
       "learning_rate": 0.1,
       "max_depth": 4,
-      "min_child_weight": 1,
+      "min_child_weight": 5,
       "subsample": 0.8,
-      "colsample_bytree": 0.5
+      "colsample_bytree": 0.3
     },
-    "n_estimators": 184,
-    "pesos": "raiz quadrada"
+    "n_estimators": 208,
+    "pesos": "nenhum"
   },
   "xgboost_ordinal": {
     "params": {
-      "learning_rate": 0.1,
+      "learning_rate": 0.05,
       "max_depth": 4,
       "min_child_weight": 5,
       "subsample": 0.8,
       "colsample_bytree": 0.5
     },
     "n_estimators": [
-      57,
-      73,
-      152,
-      193,
-      172,
-      200,
-      196,
-      140,
-      90,
-      115,
-      163,
-      139,
-      110,
-      93,
-      65
+      105,
+      124,
+      251,
+      326,
+      380,
+      424,
+      368,
+      279,
+      151,
+      189,
+      276,
+      259,
+      226,
+      251,
+      207
     ]
   },
   "stacking": {

@@ -1,5 +1,5 @@
 ﻿,exato,1 classe,2 classes,3 ou mais,previsto mais velho,previsto mais novo,erro médio (classes)
 Random Forest,48.05,36.46,10.48,5.01,25.0,26.95,0.75
-XGBoost,48.93,37.15,10.25,3.67,24.71,26.36,0.7
-XGBoost ordinal,50.03,38.42,9.01,2.54,23.17,26.81,0.65
-Stacking,50.16,38.51,8.74,2.59,23.73,26.11,0.65
+XGBoost,49.14,37.55,9.8,3.5,25.0,25.86,0.69
+XGBoost ordinal,50.75,37.8,8.9,2.55,22.97,26.28,0.64
+Stacking,50.67,37.96,8.83,2.54,23.5,25.84,0.64

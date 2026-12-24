@@ -1,10 +1,10 @@
 ﻿min_samples_leaf,max_samples,max_features,max_depth,criterion,class_weight,macro_f1_oob,exatidao_oob
 2,0.6,0.25,,gini,balanced,0.4692,0.4746
-3,0.8,0.15,24.0,entropy,balanced_subsample,0.4665,0.4787
+3,0.8,0.15,24.0,entropy,balanced_subsample,0.4663,0.4784
 3,0.6,0.15,,gini,balanced_subsample,0.4625,0.4806
 1,0.6,0.25,24.0,gini,,0.4617,0.4864
 1,0.8,0.15,,gini,,0.4604,0.4794
-3,0.8,0.1,24.0,entropy,balanced_subsample,0.4589,0.4751
+3,0.8,0.1,24.0,entropy,balanced_subsample,0.46,0.476
 5,,0.15,14.0,gini,,0.4587,0.485
 2,0.8,0.15,14.0,entropy,,0.4584,0.4806
 1,0.6,0.15,14.0,entropy,,0.4568,0.4829
@@ -16,10 +16,10 @@
 1,0.8,0.05,,entropy,balanced,0.4519,0.4618
 5,0.6,sqrt,14.0,entropy,balanced_subsample,0.4509,0.467
 2,,sqrt,14.0,gini,balanced_subsample,0.4494,0.4663
-3,0.6,sqrt,,entropy,balanced_subsample,0.4477,0.4654
+3,0.6,sqrt,,entropy,balanced_subsample,0.448,0.4653
 2,,0.05,18.0,entropy,balanced,0.4449,0.4594
 2,0.6,0.05,14.0,entropy,balanced,0.443,0.4564
 2,,sqrt,18.0,gini,,0.4389,0.4679
-1,,0.05,18.0,entropy,balanced_subsample,0.437,0.461
+1,,0.05,18.0,entropy,balanced_subsample,0.4371,0.4598
 2,0.8,sqrt,24.0,entropy,,0.4366,0.4664
 1,,0.05,18.0,entropy,,0.4324,0.4588
