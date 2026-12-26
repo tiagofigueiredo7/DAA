@@ -1,0 +1,25 @@
+﻿modelo,max_depth,n_estimators,erro_medio_anos
+perfil geral,3,200,4.8542
+perfil geral,3,400,4.5986
+perfil geral,3,600,4.4994
+perfil geral,4,200,4.614
+perfil geral,4,400,4.4431
+perfil geral,4,600,4.3877
+perfil geral,5,200,4.4699
+perfil geral,5,400,4.3649
+perfil geral,5,600,4.337
+perfil geral,6,200,4.3873
+perfil geral,6,400,4.3225
+perfil geral,6,600,4.3047
+saúde,3,200,8.1585
+saúde,3,400,7.8295
+saúde,3,600,7.7276
+saúde,4,200,7.9053
+saúde,4,400,7.6844
+saúde,4,600,7.6219
+saúde,5,200,7.7563
+saúde,5,400,7.6114
+saúde,5,600,7.5865
+saúde,6,200,7.6861
+saúde,6,400,7.5963
+saúde,6,600,7.584
