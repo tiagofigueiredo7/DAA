@@ -1,6 +1,6 @@
 # Alterações ao relatório
 
-O relatório está no Typst. Esta pasta tem as secções alteradas, prontas a copiar para lá. Os ficheiros `random_forest.typ` e `modelos.typ` não mudaram.
+O relatório está no Typst. Esta pasta tem só as secções novas ou alteradas, prontas a copiar para lá.
 
 Para ver exatamente o que mudou em cada secção, comparar com o commit "Guardar as secções do relatório como estão no Typst".
 
