@@ -2,7 +2,7 @@
 E3,+ regressão logística ordinal + Random Forest ordinal,0.5055,0.0025,0.0026,3,False
 E5,XGBoost ordinal com pesos em vez do ordinal,0.5057,0.0024,0.002,3,False
 E2,+ regressão logística,0.5047,0.0016,0.0022,4,False
-E4,+ classe esperada,0.5034,0.0003,0.0002,4,True
+E4,+ classe esperada,0.5034,0.0003,0.0002,4,False
 E6,+ regressão,0.503,-0.0001,0.0003,3,False
 E4,+ classe esperada + P(≥55),0.5028,-0.0003,0.0003,1,False
 E5,+ XGBoost ordinal com pesos,0.503,-0.0003,0.0009,3,False

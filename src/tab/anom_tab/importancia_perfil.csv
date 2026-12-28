@@ -1,190 +1,186 @@
 ﻿variavel,nome,contributo_medio_anos
-MAINSTAT,Condição perante o trabalho,3.6637
-MARSTALEGAL,Estado civil,2.6544
-HH_ACT,Ativos no agregado,1.805
-HATLEVEL,Escolaridade,1.5848
-proporcao_ativos,Proporção de ativos no agregado,1.232
-outros_no_agregado,Outras pessoas no agregado,1.2011
-HH_INACT,Inativos no agregado,1.0854
-n_medicacoes,Tipos de medicação,1.0267
-HHTYPE,Tipo de agregado,0.9958
-HHNBPERS_0_13_COD,Crianças no agregado,0.8718
-ordem_agregado,Ordem no agregado,0.732
-PA7_NAC,Mamografia,0.6182
-PA8_NAC,Citologia,0.526
-IN63,Medicação para a hipertensão,0.5189
-PL1,Usa óculos ou lentes,0.5053
-HHNBPERS_COD,Pessoas no agregado,0.3877
-n_doencas_cardiometabolicas,Doenças cardiometabólicas,0.3816
-CD2,Saúde oral,0.3813
-IN60,Medicina do trabalho,0.3607
-DH6,Consumo de refrigerantes,0.3525
-PARTNERS,Vive com cônjuge,0.307
-PA5,Pesquisa de sangue oculto,0.2982
-CD1G,Artrose,0.2949
-limitacoes_funcionais,Limitações funcionais,0.2863
-REGION,REGION,0.2671
-PA1,Vacina da gripe,0.2586
-HHINCOME,HHINCOME,0.2573
-AL1,Consumo de álcool,0.2403
-BM2,Peso,0.2346
-tem_subsistema,tem_subsistema,0.2312
-adultos_no_agregado,Adultos no agregado,0.2292
-PA6,Colonoscopia,0.2286
-IN19,Vacina do tétano,0.2269
-JOBSTAT_COD,Situação na profissão,0.2219
-AL2,Dias com álcool (2.ª a 5.ª),0.2177
-IN31,Alimento não identificado (IN31),0.2117
-n_necessidades_nao_satisfeitas,n_necessidades_nao_satisfeitas,0.2064
-IMC,Índice de massa corporal,0.2026
-IN38,Alimento não identificado (IN38),0.2006
-saude_global,Saúde global,0.1961
-IN3,Anos desde o regresso a Portugal,0.1957
-FT_PT,Trabalho a tempo completo,0.1898
-BM1,Altura,0.1883
-PE9,Tempo sentado,0.1789
-MD1,Medicamentos receitados,0.1724
-SK5,Exposição ao fumo,0.1658
-DH2,DH2,0.1648
-HS1,Saúde autoavaliada,0.1606
-mobilidade,Dificuldade de locomoção,0.1504
-anos_como_fumador,Anos como fumador,0.1424
-AW1,AW1,0.1416
-AL6,Consumo excessivo de álcool,0.1412
-PE6,Dias de desporto por semana,0.127
-IN68,Alimento não identificado (IN68),0.1246
-PL5,Dificuldade em ouvir com ruído,0.1199
-PL9_tot,Dificuldade em mastigar,0.1194
-IN17,Razão para não ir ao dentista,0.1179
-DEG_URB,DEG_URB,0.1147
-IN65,Medicação para o colesterol,0.1137
-SEX,Sexo,0.1056
-IN47,Idade de início do tabaco,0.1025
-AM1,Última consulta de dentista,0.1012
-IN32,Alimento não identificado (IN32),0.1009
-IN4,Anos de residência em Portugal,0.099
-IN16,Motivo da última ida ao dentista,0.0981
-LOCNACE_COD,LOCNACE_COD,0.0971
-DH1,Consumo de fruta,0.0951
-HO34_COD,HO34_COD,0.091
-IN14,Causa da limitação ou doença,0.0852
-SS1,SS1,0.085
-AW2_COD,AW2_COD,0.0847
-IN33,Alimento não identificado (IN33),0.0838
-IN18,Escovagem dos dentes,0.0831
-SK6,Cigarros eletrónicos,0.0821
-UN2B,UN2B,0.081
-IN67,IN67,0.0805
-PE8,Dias de treino de força,0.0788
-PE1,Esforço físico nas tarefas,0.0786
-phq8,Sintomas depressivos (PHQ-8),0.0762
-PL7,PL7,0.074
-CD1P,Colesterol elevado,0.0725
-IN69,Alimento não identificado (IN69),0.0716
-HS3,Limitação nas atividades habituais,0.0714
-IN57,IN57,0.0702
-pais_nascidos_no_estrangeiro,pais_nascidos_no_estrangeiro,0.0687
-AM6B,Consultou psicólogo ou psiquiatra,0.0676
-satisfacao_vida,satisfacao_vida,0.0642
-n_doencas_cronicas,N.º de doenças crónicas,0.0642
-bebidas_por_semana,Bebidas por semana,0.063
-IN66,"Medicação para depressão, ansiedade ou sono",0.0625
-IN44,Tipo de tabaco,0.0608
-PL4,PL4,0.0607
-PL6,PL6,0.06
-IN54,IN54,0.059
-dias_atividade_fisica,Dias de atividade física,0.0577
-JOBISCO_COD,Profissão,0.0566
-IN9,IN9,0.0563
-IN43,Consumo atual de tabaco,0.0551
-PL2,PL2,0.0545
-CD1K,Alergia,0.0542
-MH1A,MH1A,0.0537
-PA3,PA3,0.0522
-UN1B,UN1B,0.0494
-CD1O,CD1O,0.0491
-PE3,Tempo a andar a pé,0.0484
-CD1D,CD1D,0.0462
-IN50,IN50,0.0459
-IN34,Alimento não identificado (IN34),0.0454
-PE2,Dias a andar a pé,0.0441
-SS3,SS3,0.0428
-IN1,IN1,0.0427
-AM5,AM5,0.042
-UN1A,UN1A,0.0409
-IN53,IN53,0.0409
-dor,Dor,0.0403
-UN2A,UN2A,0.04
-CD1M,CD1M,0.0394
-n_doencas_musculoesqueleticas,Problemas músculo-esqueléticos,0.0391
-IN71,Alimento não identificado (IN71),0.0381
-IC3,IC3,0.0373
-MH1E,MH1E,0.0352
-n_alimentos_dia_anterior,n_alimentos_dia_anterior,0.0338
-IN8,IN8,0.0333
-SK2,Cigarros por dia,0.0331
-DH5,DH5,0.0329
-AM4,Última consulta de especialidade,0.032
-AM6A,AM6A,0.032
-IN35,Alimento não identificado (IN35),0.0315
-CD1E,Hipertensão,0.0305
-SS2,SS2,0.0305
-IN30,Alimento não identificado (IN30),0.03
-IN52,IN52,0.0288
-IN70,Alimento não identificado (IN70),0.0271
-n_rastreios_recentes,n_rastreios_recentes,0.0261
-IN51,IN51,0.0261
-n_coberturas_seguro,n_coberturas_seguro,0.026
-MH1C,MH1C,0.0252
-PN2,Interferência da dor,0.0248
-DH3,DH3,0.0245
-PL3,Usa aparelho auditivo,0.0241
-HO12_COD,HO12_COD,0.0232
-MH1D,MH1D,0.0225
-IN29,IN29,0.0224
-MH1H,MH1H,0.0222
-IN55,IN55,0.0197
-IN37,Alimento não identificado (IN37),0.0195
-MD2,MD2,0.018
-DH4,DH4,0.018
-IN41,Alimento não identificado (IN41),0.0179
-UN2C,UN2C,0.0176
-AM7,AM7,0.0174
-SK3,Já fumou diariamente,0.017
-MH1G,MH1G,0.0166
-CD1I,CD1I,0.0166
-PA4,PA4,0.0148
-IN39,Alimento não identificado (IN39),0.0146
-PA2,Medição da tensão arterial,0.0144
-MH1F,MH1F,0.0142
-IN36,Alimento não identificado (IN36),0.0138
-HS2,Doença prolongada,0.0131
-IN59,IN59,0.0131
-AM3,AM3,0.0129
-CD1N,CD1N,0.0129
-IN49,IN49,0.0116
-IN64,Medicação para a diabetes,0.0112
-PE4,PE4,0.011
-PL8,PL8,0.0109
-IN40,Alimento não identificado (IN40),0.0102
-IN56,IN56,0.0097
-UN2D,UN2D,0.0096
-CD1A,CD1A,0.0095
-IC2,IC2,0.0094
-AC1B,AC1B,0.0091
-nacionalidade_estrangeira,nacionalidade_estrangeira,0.0089
-AM2,Última consulta de medicina geral,0.0085
-MH1B,MH1B,0.0083
-AC1C,AC1C,0.0073
-IN6,Seguro de saúde,0.0073
-CD1H,CD1H,0.0072
-gravidade_acidente,gravidade_acidente,0.0055
-CD1J,Diabetes,0.0049
-CD1B,CD1B,0.0046
-nascido_no_estrangeiro,nascido_no_estrangeiro,0.0038
-IN42,Alimento não identificado (IN42),0.0019
-CD1C,CD1C,0.0017
-IN61,IN61,0.0017
-CD1F,CD1F,0.0015
-AC1A,AC1A,0.0009
-CD1L,CD1L,0.0009
+MAINSTAT,Condição perante o trabalho,5.0796
+MARSTALEGAL,Estado civil,2.774
+HATLEVEL,Escolaridade,1.8431
+HHTYPE,Tipo de agregado,1.1256
+n_medicacoes,Tipos de medicação,1.0761
+PA8_NAC,Citologia,0.7807
+ordem_agregado,Ordem no agregado,0.7704
+HHNBPERS_0_13_COD,Crianças no agregado,0.7651
+IN63,Medicação para a hipertensão,0.6914
+IN60,Medicina do trabalho,0.6868
+HHNBPERS_COD,Pessoas no agregado,0.6696
+PA7_NAC,Mamografia,0.6433
+PL1,Usa óculos ou lentes,0.5588
+n_doencas_cardiometabolicas,Doenças cardiometabólicas,0.542
+DH6,Consumo de refrigerantes,0.4882
+PA1,Vacina da gripe,0.4671
+CD2,Saúde oral,0.4085
+limitacoes_funcionais,Limitações funcionais,0.3802
+CD1G,Artrose,0.3631
+HHINCOME,HHINCOME,0.3151
+IN3,Anos desde o regresso a Portugal,0.3124
+REGION,REGION,0.3114
+BM2,Peso,0.3013
+HS1,Saúde autoavaliada,0.2913
+AL2,Dias com álcool (2.ª a 5.ª),0.285
+JOBSTAT_COD,Situação na profissão,0.2822
+tem_subsistema,tem_subsistema,0.2786
+IN19,Vacina do tétano,0.2748
+PA5,Pesquisa de sangue oculto,0.2721
+PE9,Tempo sentado,0.268
+MD1,Medicamentos receitados,0.2594
+FT_PT,Trabalho a tempo completo,0.2578
+n_necessidades_nao_satisfeitas,n_necessidades_nao_satisfeitas,0.2467
+PA6,Colonoscopia,0.2456
+saude_global,Saúde global,0.2348
+IN31,Alimento não identificado (IN31),0.2251
+BM1,Altura,0.2213
+IMC,Índice de massa corporal,0.2129
+PARTNERS,Vive com cônjuge,0.2098
+adultos_no_agregado,Adultos no agregado,0.2086
+mobilidade,Dificuldade de locomoção,0.2072
+AL1,Consumo de álcool,0.2022
+SK5,Exposição ao fumo,0.2013
+DH2,DH2,0.1953
+IN38,Alimento não identificado (IN38),0.1936
+AL6,Consumo excessivo de álcool,0.1874
+PL9_tot,Dificuldade em mastigar,0.1785
+IN68,Alimento não identificado (IN68),0.1634
+AW1,AW1,0.1581
+DEG_URB,DEG_URB,0.1534
+IN17,Razão para não ir ao dentista,0.1498
+PE6,Dias de desporto por semana,0.1489
+PL5,Dificuldade em ouvir com ruído,0.1473
+IN65,Medicação para o colesterol,0.1454
+DH1,Consumo de fruta,0.1431
+anos_como_fumador,Anos como fumador,0.1351
+IN67,IN67,0.1311
+PE1,Esforço físico nas tarefas,0.131
+IN18,Escovagem dos dentes,0.1263
+IN47,Idade de início do tabaco,0.1197
+IN16,Motivo da última ida ao dentista,0.1176
+IN33,Alimento não identificado (IN33),0.1149
+UN2B,UN2B,0.1107
+IN4,Anos de residência em Portugal,0.1083
+HO34_COD,HO34_COD,0.1065
+IN32,Alimento não identificado (IN32),0.1056
+AM6B,Consultou psicólogo ou psiquiatra,0.1056
+LOCNACE_COD,LOCNACE_COD,0.1029
+IN14,Causa da limitação ou doença,0.1025
+SS1,SS1,0.0978
+IN44,Tipo de tabaco,0.097
+SK6,Cigarros eletrónicos,0.0967
+SEX,Sexo,0.0949
+AM1,Última consulta de dentista,0.0939
+phq8,Sintomas depressivos (PHQ-8),0.0932
+PL7,PL7,0.0895
+CD1K,Alergia,0.0851
+AW2_COD,AW2_COD,0.0839
+IN57,IN57,0.0818
+IN43,Consumo atual de tabaco,0.0783
+IN9,IN9,0.0771
+pais_nascidos_no_estrangeiro,pais_nascidos_no_estrangeiro,0.0756
+bebidas_por_semana,Bebidas por semana,0.0723
+PE8,Dias de treino de força,0.068
+IN69,Alimento não identificado (IN69),0.0678
+CD1P,Colesterol elevado,0.0675
+dias_atividade_fisica,Dias de atividade física,0.0628
+IN1,IN1,0.0608
+IN66,"Medicação para depressão, ansiedade ou sono",0.0605
+CD1M,CD1M,0.0597
+satisfacao_vida,satisfacao_vida,0.0596
+n_doencas_cronicas,N.º de doenças crónicas,0.0591
+PE3,Tempo a andar a pé,0.059
+CD1D,CD1D,0.0587
+PL6,PL6,0.0582
+IC3,IC3,0.0581
+MH1A,MH1A,0.0536
+AM5,AM5,0.0532
+PL4,PL4,0.0514
+JOBISCO_COD,Profissão,0.051
+IN50,IN50,0.0509
+SS3,SS3,0.0507
+IN54,IN54,0.0494
+dor,Dor,0.0488
+CD1O,CD1O,0.0488
+UN1B,UN1B,0.0487
+IN34,Alimento não identificado (IN34),0.047
+IN8,IN8,0.0466
+UN2A,UN2A,0.0447
+PL2,PL2,0.0432
+PA3,PA3,0.0425
+IN53,IN53,0.0411
+AM4,Última consulta de especialidade,0.041
+PE2,Dias a andar a pé,0.0408
+PL3,Usa aparelho auditivo,0.0404
+CD1E,Hipertensão,0.0399
+MH1E,MH1E,0.0372
+IN71,Alimento não identificado (IN71),0.0355
+DH5,DH5,0.0352
+AM6A,AM6A,0.0351
+UN1A,UN1A,0.0324
+n_alimentos_dia_anterior,n_alimentos_dia_anterior,0.0324
+PN2,Interferência da dor,0.0319
+SK3,Já fumou diariamente,0.0294
+IN51,IN51,0.0288
+IN70,Alimento não identificado (IN70),0.0287
+n_doencas_musculoesqueleticas,Problemas músculo-esqueléticos,0.0279
+MH1C,MH1C,0.027
+IN30,Alimento não identificado (IN30),0.0265
+IN52,IN52,0.0264
+HO12_COD,HO12_COD,0.026
+SK2,Cigarros por dia,0.0253
+HS3,Limitação nas atividades habituais,0.0251
+UN2C,UN2C,0.0249
+MH1H,MH1H,0.0246
+n_coberturas_seguro,n_coberturas_seguro,0.0245
+IN29,IN29,0.0236
+SS2,SS2,0.0234
+PE4,PE4,0.0232
+AM7,AM7,0.0231
+HS2,Doença prolongada,0.0222
+DH3,DH3,0.0211
+IN41,Alimento não identificado (IN41),0.0211
+MH1F,MH1F,0.02
+MD2,MD2,0.0199
+IN55,IN55,0.0195
+IN36,Alimento não identificado (IN36),0.0193
+IN39,Alimento não identificado (IN39),0.0192
+MH1G,MH1G,0.0185
+IN35,Alimento não identificado (IN35),0.017
+n_rastreios_recentes,n_rastreios_recentes,0.0168
+MH1D,MH1D,0.0159
+PL8,PL8,0.0154
+UN2D,UN2D,0.0152
+IN49,IN49,0.015
+PA2,Medição da tensão arterial,0.0146
+CD1I,CD1I,0.0131
+nacionalidade_estrangeira,nacionalidade_estrangeira,0.0127
+IN64,Medicação para a diabetes,0.0122
+IN59,IN59,0.0121
+IN37,Alimento não identificado (IN37),0.0116
+DH4,DH4,0.0115
+MH1B,MH1B,0.0112
+AM3,AM3,0.0108
+CD1A,CD1A,0.0101
+PA4,PA4,0.0101
+IN56,IN56,0.0101
+CD1N,CD1N,0.0093
+IN40,Alimento não identificado (IN40),0.0084
+IC2,IC2,0.0079
+AM2,Última consulta de medicina geral,0.0076
+AC1B,AC1B,0.007
+CD1J,Diabetes,0.006
+gravidade_acidente,gravidade_acidente,0.0059
+CD1H,CD1H,0.0052
+IN6,Seguro de saúde,0.005
+CD1B,CD1B,0.0043
+nascido_no_estrangeiro,nascido_no_estrangeiro,0.0036
+AC1C,AC1C,0.0032
+IN61,IN61,0.0025
+AC1A,AC1A,0.0022
+CD1F,CD1F,0.0018
+IN42,Alimento não identificado (IN42),0.0017
+CD1C,CD1C,0.0014
+CD1L,CD1L,0.0002
