@@ -1,8 +1,0 @@
-// Subsecção "Stacking" (incluída a seguir a "== Stacking").
-// Código: src/nb_modelos_stacking.ipynb e src/nb_submissao.ipynb.
-
-No Stacking, um meta-modelo aprende a combinar as previsões de vários modelos de base @wolpert1992stacking. Os modelos de base são a Random Forest, o XGBoost multiclasse e o XGBoost ordinal, três formas diferentes de usar os mesmos dados (_bagging_, _boosting_ multiclasse e _boosting_ ordinal). O meta-modelo é uma regressão logística sobre as 16 probabilidades de cada base (48 colunas padronizadas), treinada com previsões _out-of-fold_ para não aprender com previsões feitas sobre registos que as bases já viram. Na submissão usou-se o `StackingClassifier` do scikit-learn, que faz o mesmo internamente.
-
-Foram comparadas várias variantes sobre as previsões das partições de afinação. Todas ficam entre 0,496 e 0,503: sem o modelo ordinal o Stacking dá 0,501, e a média simples das probabilidades das três bases dá 0,500, o que indica que o meta-modelo pouco mais aprende do que uma média ponderada. A melhor variante usa regularização forte ($C = 0,01$) e pesos equilibrados por classe (`class_weight="balanced"`), que trocam alguma exatidão por mais previsões das faixas pequenas. A margem do Stacking é limitada pela pouca diversidade das bases: preveem a mesma classe em 67% a 74% dos registos e falham nos mesmos registos ambíguos.
-
-Testou-se ainda multiplicar a probabilidade de cada classe por um fator ajustado ao Macro F1. O ganho aparente de +0,009 nos registos usados no ajuste cai para +0,001 em validação aninhada (e é praticamente nulo nos dois XGBoost), pelo que o ajuste foi abandonado.
