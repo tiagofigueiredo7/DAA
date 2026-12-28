@@ -1,129 +1,129 @@
 ﻿variavel,nome,contributo_medio_anos
-n_medicacoes,Tipos de medicação,2.3942
-DH6,Consumo de refrigerantes,1.6338
-CD2,Saúde oral,1.4332
-CD1G,Artrose,1.406
-IN63,Medicação para a hipertensão,1.3892
-PL1,Usa óculos ou lentes,1.3847
-limitacoes_funcionais,Limitações funcionais,1.3454
-MD1,Medicamentos receitados,1.2715
-HS1,Saúde autoavaliada,1.2233
-SK5,Exposição ao fumo,1.08
-n_doencas_cardiometabolicas,Doenças cardiometabólicas,1.0361
-AL2,Dias com álcool (2.ª a 5.ª),1.0142
-IMC,Índice de massa corporal,0.8841
-IN68,Alimento não identificado (IN68),0.8234
-IN31,Alimento não identificado (IN31),0.7744
-BM1,Altura,0.7706
-SEX,Sexo,0.6811
-PL9_tot,Dificuldade em mastigar,0.6802
-PE1,Esforço físico nas tarefas,0.6764
-AL6,Consumo excessivo de álcool,0.6608
-mobilidade,Dificuldade de locomoção,0.6272
-n_necessidades_nao_satisfeitas,n_necessidades_nao_satisfeitas,0.6247
-IN17,Razão para não ir ao dentista,0.5839
-PE9,Tempo sentado,0.5747
-AL1,Consumo de álcool,0.5414
-IN16,Motivo da última ida ao dentista,0.5375
-IN65,Medicação para o colesterol,0.5323
-saude_global,Saúde global,0.5258
-BM2,Peso,0.5138
-IN33,Alimento não identificado (IN33),0.4898
-DH2,DH2,0.4853
-CD1K,Alergia,0.4656
-IN18,Escovagem dos dentes,0.4497
-IN38,Alimento não identificado (IN38),0.4296
-PE6,Dias de desporto por semana,0.4185
-DH1,Consumo de fruta,0.4024
-UN2B,UN2B,0.4017
-IN32,Alimento não identificado (IN32),0.357
-AM1,Última consulta de dentista,0.3513
-IN44,Tipo de tabaco,0.3376
-phq8,Sintomas depressivos (PHQ-8),0.32
-IN14,Causa da limitação ou doença,0.3149
-AM6B,Consultou psicólogo ou psiquiatra,0.3121
-PE2,Dias a andar a pé,0.31
-IN69,Alimento não identificado (IN69),0.2899
-IN43,Consumo atual de tabaco,0.2547
-PE8,Dias de treino de força,0.25
-PL7,PL7,0.2459
-HO34_COD,HO34_COD,0.2367
-PL5,Dificuldade em ouvir com ruído,0.2174
-CD1M,CD1M,0.2081
-dor,Dor,0.2062
-MH1E,MH1E,0.2053
-AM4,Última consulta de especialidade,0.2024
-UN2A,UN2A,0.1942
-PL6,PL6,0.1826
-IN35,Alimento não identificado (IN35),0.1644
-MH1D,MH1D,0.1597
-HS2,Doença prolongada,0.1583
-n_doencas_musculoesqueleticas,Problemas músculo-esqueléticos,0.1569
-PL3,Usa aparelho auditivo,0.1552
-SK3,Já fumou diariamente,0.1482
-IN34,Alimento não identificado (IN34),0.1476
-MH1A,MH1A,0.1452
-CD1D,CD1D,0.1431
-IN66,"Medicação para depressão, ansiedade ou sono",0.1423
-SK6,Cigarros eletrónicos,0.1391
-IN41,Alimento não identificado (IN41),0.1379
-bebidas_por_semana,Bebidas por semana,0.1366
-PL4,PL4,0.1249
-IN36,Alimento não identificado (IN36),0.1244
-n_doencas_cronicas,N.º de doenças crónicas,0.1234
-CD1P,Colesterol elevado,0.1191
-IN8,IN8,0.1187
-dias_atividade_fisica,Dias de atividade física,0.1172
-SK2,Cigarros por dia,0.1112
-AM5,AM5,0.1009
-CD1E,Hipertensão,0.0951
-PL8,PL8,0.0942
-IN70,Alimento não identificado (IN70),0.0933
-PE3,Tempo a andar a pé,0.0874
-n_alimentos_dia_anterior,n_alimentos_dia_anterior,0.0825
-AM6A,AM6A,0.0787
-AC1B,AC1B,0.0765
-DH5,DH5,0.076
-UN1B,UN1B,0.0751
-PN2,Interferência da dor,0.0749
-CD1B,CD1B,0.0748
-UN2D,UN2D,0.0745
-IN9,IN9,0.0738
-CD1O,CD1O,0.0729
-IN30,Alimento não identificado (IN30),0.0723
-CD1A,CD1A,0.0626
-MH1G,MH1G,0.0596
-HS3,Limitação nas atividades habituais,0.0594
-MH1H,MH1H,0.0582
-DH3,DH3,0.0566
-AM2,Última consulta de medicina geral,0.0549
-MD2,MD2,0.0548
-PL2,PL2,0.0535
-IN71,Alimento não identificado (IN71),0.0532
-MH1F,MH1F,0.05
-AM7,AM7,0.0486
-UN1A,UN1A,0.0477
-IN64,Medicação para a diabetes,0.0462
-MH1C,MH1C,0.0437
-IN37,Alimento não identificado (IN37),0.0418
-UN2C,UN2C,0.0394
-CD1I,CD1I,0.039
-DH4,DH4,0.0376
-IN49,IN49,0.034
-IN40,Alimento não identificado (IN40),0.032
-CD1H,CD1H,0.0302
-CD1J,Diabetes,0.03
-AM3,AM3,0.0277
-IN39,Alimento não identificado (IN39),0.0241
-AC1C,AC1C,0.0217
-MH1B,MH1B,0.0211
-IN42,Alimento não identificado (IN42),0.0197
-HO12_COD,HO12_COD,0.0196
-IN29,IN29,0.0182
-AC1A,AC1A,0.0136
-PE4,PE4,0.0107
-CD1N,CD1N,0.0075
-gravidade_acidente,gravidade_acidente,0.0069
-CD1C,CD1C,0.0049
-CD1F,CD1F,0.0022
-CD1L,CD1L,0.0006
+n_medicacoes,Tipos de medicação,2.3141
+DH6,Consumo de refrigerantes,1.6034
+CD2,Saúde oral,1.4355
+CD1G,Artrose,1.4132
+PL1,Usa óculos ou lentes,1.3754
+IN63,Medicação para a hipertensão,1.3217
+HS1,Saúde autoavaliada,1.2512
+limitacoes_funcionais,Limitações funcionais,1.1819
+MD1,Medicamentos receitados,1.174
+n_doencas_cardiometabolicas,Doenças cardiometabólicas,1.1156
+SK5,Exposição ao fumo,1.073
+AL2,Dias com álcool (2.ª a 5.ª),0.9258
+IMC,Índice de massa corporal,0.8809
+IN68,Alimento não identificado (IN68),0.824
+IN31,Alimento não identificado (IN31),0.7821
+BM1,Altura,0.7815
+PL9_tot,Dificuldade em mastigar,0.7284
+SEX,Sexo,0.6914
+PE1,Esforço físico nas tarefas,0.6724
+AL6,Consumo excessivo de álcool,0.6697
+n_necessidades_nao_satisfeitas,n_necessidades_nao_satisfeitas,0.6076
+IN65,Medicação para o colesterol,0.6052
+AL1,Consumo de álcool,0.6011
+mobilidade,Dificuldade de locomoção,0.5914
+IN17,Razão para não ir ao dentista,0.5841
+PE9,Tempo sentado,0.5707
+BM2,Peso,0.5065
+IN33,Alimento não identificado (IN33),0.4915
+IN38,Alimento não identificado (IN38),0.4823
+IN16,Motivo da última ida ao dentista,0.4744
+CD1K,Alergia,0.4724
+DH2,DH2,0.4612
+IN18,Escovagem dos dentes,0.4479
+saude_global,Saúde global,0.4383
+DH1,Consumo de fruta,0.4242
+AM1,Última consulta de dentista,0.4229
+PE6,Dias de desporto por semana,0.4224
+UN2B,UN2B,0.4068
+IN14,Causa da limitação ou doença,0.375
+IN32,Alimento não identificado (IN32),0.3543
+phq8,Sintomas depressivos (PHQ-8),0.3519
+AM6B,Consultou psicólogo ou psiquiatra,0.3213
+PE2,Dias a andar a pé,0.3072
+IN69,Alimento não identificado (IN69),0.298
+IN44,Tipo de tabaco,0.2974
+IN43,Consumo atual de tabaco,0.2873
+PL7,PL7,0.2633
+PL6,PL6,0.2628
+PE8,Dias de treino de força,0.2474
+PL5,Dificuldade em ouvir com ruído,0.2387
+HO34_COD,HO34_COD,0.2309
+UN2A,UN2A,0.2149
+dor,Dor,0.2121
+CD1M,CD1M,0.2109
+MH1E,MH1E,0.1953
+AM4,Última consulta de especialidade,0.1953
+IN35,Alimento não identificado (IN35),0.1694
+bebidas_por_semana,Bebidas por semana,0.1628
+CD1P,Colesterol elevado,0.1617
+PL3,Usa aparelho auditivo,0.1513
+MH1D,MH1D,0.1484
+MH1A,MH1A,0.1471
+SK3,Já fumou diariamente,0.1465
+IN66,"Medicação para depressão, ansiedade ou sono",0.1448
+IN34,Alimento não identificado (IN34),0.143
+SK6,Cigarros eletrónicos,0.1418
+HS2,Doença prolongada,0.1416
+PL4,PL4,0.1381
+CD1D,CD1D,0.1377
+n_doencas_cronicas,N.º de doenças crónicas,0.1369
+IN41,Alimento não identificado (IN41),0.1367
+n_doencas_musculoesqueleticas,Problemas músculo-esqueléticos,0.1356
+IN36,Alimento não identificado (IN36),0.125
+IN8,IN8,0.1173
+dias_atividade_fisica,Dias de atividade física,0.1171
+SK2,Cigarros por dia,0.1139
+AM5,AM5,0.1014
+IN9,IN9,0.0956
+n_alimentos_dia_anterior,n_alimentos_dia_anterior,0.091
+IN70,Alimento não identificado (IN70),0.0885
+PE3,Tempo a andar a pé,0.0864
+CD1E,Hipertensão,0.0841
+IN30,Alimento não identificado (IN30),0.0831
+AM6A,AM6A,0.0821
+UN1B,UN1B,0.0786
+DH5,DH5,0.075
+AC1B,AC1B,0.0745
+CD1B,CD1B,0.0731
+PL8,PL8,0.0726
+PN2,Interferência da dor,0.0713
+UN2D,UN2D,0.0685
+HS3,Limitação nas atividades habituais,0.068
+CD1A,CD1A,0.0671
+CD1O,CD1O,0.0668
+DH3,DH3,0.0609
+PL2,PL2,0.058
+AM2,Última consulta de medicina geral,0.0548
+MD2,MD2,0.0526
+MH1G,MH1G,0.0526
+MH1H,MH1H,0.0526
+MH1C,MH1C,0.0515
+UN1A,UN1A,0.0515
+MH1F,MH1F,0.0513
+IN71,Alimento não identificado (IN71),0.0496
+AM7,AM7,0.045
+IN64,Medicação para a diabetes,0.0446
+CD1I,CD1I,0.0419
+IN37,Alimento não identificado (IN37),0.0389
+DH4,DH4,0.0368
+IN49,IN49,0.0363
+UN2C,UN2C,0.0358
+IN40,Alimento não identificado (IN40),0.0323
+AM3,AM3,0.0295
+CD1J,Diabetes,0.0286
+CD1H,CD1H,0.0284
+IN39,Alimento não identificado (IN39),0.0265
+MH1B,MH1B,0.0232
+AC1C,AC1C,0.0226
+IN42,Alimento não identificado (IN42),0.0209
+HO12_COD,HO12_COD,0.0197
+IN29,IN29,0.0173
+AC1A,AC1A,0.0133
+PE4,PE4,0.0113
+gravidade_acidente,gravidade_acidente,0.0072
+CD1N,CD1N,0.0064
+CD1C,CD1C,0.0047
+CD1F,CD1F,0.0019
+CD1L,CD1L,0.0004

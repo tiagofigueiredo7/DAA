@@ -1,41 +1,41 @@
 ﻿modelo,grupo,variavel,nome,anos
-perfil geral,mais velho,MAINSTAT,Condição perante o trabalho,4.383
-perfil geral,mais velho,MARSTALEGAL,Estado civil,3.629
-perfil geral,mais velho,HATLEVEL,Escolaridade,2.549
-perfil geral,mais velho,HHTYPE,Tipo de agregado,1.201
-perfil geral,mais velho,HHNBPERS_0_13_COD,Crianças no agregado,0.869
-perfil geral,mais velho,IN60,Medicina do trabalho,0.731
-perfil geral,mais velho,FT_PT,Trabalho a tempo completo,0.587
-perfil geral,mais velho,n_medicacoes,Tipos de medicação,0.522
-perfil geral,mais velho,limitacoes_funcionais,Limitações funcionais,0.51
-perfil geral,mais velho,AW1,AW1,0.491
-perfil geral,mais novo,MAINSTAT,Condição perante o trabalho,-6.668
-perfil geral,mais novo,MARSTALEGAL,Estado civil,-2.602
-perfil geral,mais novo,HATLEVEL,Escolaridade,-2.06
-perfil geral,mais novo,n_medicacoes,Tipos de medicação,-0.917
-perfil geral,mais novo,IN63,Medicação para a hipertensão,-0.638
-perfil geral,mais novo,ordem_agregado,Ordem no agregado,-0.607
-perfil geral,mais novo,IN60,Medicina do trabalho,-0.571
-perfil geral,mais novo,FT_PT,Trabalho a tempo completo,-0.471
-perfil geral,mais novo,n_doencas_cardiometabolicas,Doenças cardiometabólicas,-0.413
-perfil geral,mais novo,AW1,AW1,-0.371
-saúde,mais velho,n_medicacoes,Tipos de medicação,3.042
-saúde,mais velho,limitacoes_funcionais,Limitações funcionais,2.202
-saúde,mais velho,HS1,Saúde autoavaliada,1.727
-saúde,mais velho,IN63,Medicação para a hipertensão,1.383
-saúde,mais velho,MD1,Medicamentos receitados,1.145
-saúde,mais velho,DH6,Consumo de refrigerantes,1.132
-saúde,mais velho,n_doencas_cardiometabolicas,Doenças cardiometabólicas,1.117
-saúde,mais velho,CD1G,Artrose,1.115
-saúde,mais velho,mobilidade,Dificuldade de locomoção,0.969
-saúde,mais velho,SK5,Exposição ao fumo,0.947
-saúde,mais novo,n_medicacoes,Tipos de medicação,-3.559
-saúde,mais novo,IN63,Medicação para a hipertensão,-1.937
-saúde,mais novo,CD1G,Artrose,-1.817
-saúde,mais novo,CD2,Saúde oral,-1.72
-saúde,mais novo,limitacoes_funcionais,Limitações funcionais,-1.702
-saúde,mais novo,HS1,Saúde autoavaliada,-1.605
-saúde,mais novo,n_doencas_cardiometabolicas,Doenças cardiometabólicas,-1.46
-saúde,mais novo,MD1,Medicamentos receitados,-1.27
-saúde,mais novo,DH6,Consumo de refrigerantes,-1.094
-saúde,mais novo,saude_global,Saúde global,-0.926
+perfil geral,mais velho,MAINSTAT,Condição perante o trabalho,5.335
+perfil geral,mais velho,MARSTALEGAL,Estado civil,3.676
+perfil geral,mais velho,HATLEVEL,Escolaridade,2.446
+perfil geral,mais velho,HHTYPE,Tipo de agregado,1.136
+perfil geral,mais velho,IN60,Medicina do trabalho,0.961
+perfil geral,mais velho,HHNBPERS_0_13_COD,Crianças no agregado,0.842
+perfil geral,mais velho,limitacoes_funcionais,Limitações funcionais,0.535
+perfil geral,mais velho,AW1,Faltas ao trabalho por doença,0.521
+perfil geral,mais velho,n_medicacoes,Tipos de medicação,0.512
+perfil geral,mais velho,HHNBPERS_COD,Pessoas no agregado,0.495
+perfil geral,mais novo,MAINSTAT,Condição perante o trabalho,-6.273
+perfil geral,mais novo,MARSTALEGAL,Estado civil,-3.002
+perfil geral,mais novo,HATLEVEL,Escolaridade,-1.797
+perfil geral,mais novo,n_medicacoes,Tipos de medicação,-0.992
+perfil geral,mais novo,ordem_agregado,Ordem no agregado,-0.932
+perfil geral,mais novo,IN60,Medicina do trabalho,-0.632
+perfil geral,mais novo,IN63,Medicação para a hipertensão,-0.588
+perfil geral,mais novo,n_doencas_cardiometabolicas,Doenças cardiometabólicas,-0.527
+perfil geral,mais novo,HHNBPERS_COD,Pessoas no agregado,-0.399
+perfil geral,mais novo,limitacoes_funcionais,Limitações funcionais,-0.37
+saúde,mais velho,n_medicacoes,Tipos de medicação,2.896
+saúde,mais velho,limitacoes_funcionais,Limitações funcionais,1.926
+saúde,mais velho,HS1,Saúde autoavaliada,1.911
+saúde,mais velho,CD1G,Artrose,1.355
+saúde,mais velho,IN63,Medicação para a hipertensão,1.135
+saúde,mais velho,DH6,Consumo de refrigerantes,1.111
+saúde,mais velho,n_doencas_cardiometabolicas,Doenças cardiometabólicas,1.08
+saúde,mais velho,MD1,Medicamentos receitados,1.073
+saúde,mais velho,PL1,Usa óculos ou lentes,0.982
+saúde,mais velho,SK5,Exposição ao fumo,0.946
+saúde,mais novo,n_medicacoes,Tipos de medicação,-3.556
+saúde,mais novo,CD1G,Artrose,-1.924
+saúde,mais novo,IN63,Medicação para a hipertensão,-1.845
+saúde,mais novo,HS1,Saúde autoavaliada,-1.664
+saúde,mais novo,n_doencas_cardiometabolicas,Doenças cardiometabólicas,-1.662
+saúde,mais novo,CD2,Saúde oral,-1.649
+saúde,mais novo,limitacoes_funcionais,Limitações funcionais,-1.468
+saúde,mais novo,MD1,Medicamentos receitados,-1.177
+saúde,mais novo,DH6,Consumo de refrigerantes,-1.145
+saúde,mais novo,IN65,Medicação para o colesterol,-0.78

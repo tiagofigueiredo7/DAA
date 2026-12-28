@@ -1,25 +1,25 @@
 ﻿modelo,max_depth,n_estimators,erro_medio_anos
-perfil geral,3,200,5.4039
-perfil geral,3,400,5.2224
-perfil geral,3,600,5.1554
-perfil geral,4,200,5.2197
-perfil geral,4,400,5.0945
-perfil geral,4,600,5.0468
-perfil geral,5,200,5.0982
-perfil geral,5,400,5.0157
-perfil geral,5,600,4.9894
-perfil geral,6,200,5.0416
-perfil geral,6,400,4.9791
-perfil geral,6,600,4.9641
-saúde,3,200,8.1651
-saúde,3,400,7.8657
-saúde,3,600,7.7716
-saúde,4,200,7.9174
-saúde,4,400,7.7179
-saúde,4,600,7.6714
-saúde,5,200,7.7895
-saúde,5,400,7.6549
-saúde,5,600,7.6295
-saúde,6,200,7.7294
-saúde,6,400,7.6449
-saúde,6,600,7.6463
+perfil geral,3,200,5.392
+perfil geral,3,400,5.2009
+perfil geral,3,600,5.1354
+perfil geral,4,200,5.2139
+perfil geral,4,400,5.0776
+perfil geral,4,600,5.0419
+perfil geral,5,200,5.1102
+perfil geral,5,400,5.021
+perfil geral,5,600,4.9993
+perfil geral,6,200,5.0649
+perfil geral,6,400,4.9916
+perfil geral,6,600,4.9839
+saúde,3,200,8.1716
+saúde,3,400,7.8748
+saúde,3,600,7.7764
+saúde,4,200,7.9403
+saúde,4,400,7.7345
+saúde,4,600,7.6733
+saúde,5,200,7.8022
+saúde,5,400,7.6629
+saúde,5,600,7.6427
+saúde,6,200,7.732
+saúde,6,400,7.6509
+saúde,6,600,7.6412
