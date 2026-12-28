@@ -49,7 +49,7 @@ Os _notebooks_ estão na pasta `src/` e devem ser corridos a partir dessa pasta,
 # DAA (Data and Machine Learning) (English)
 Group project developed within the scope of the Data and Machine Learning course (_Dados e Aprendizagem Automática_). The project consists of predicting each person's age group (16 classes, from 15-17 to 85+) from their answers to the Portuguese National Health Survey 2019, in a _Kaggle_ competition scored by _Macro F1_.
 
-The work covers the exploration and preparation of the dataset, the tuning of a _Random Forest_, an _XGBoost_ and an ordinal _XGBoost_, and their combination in a _Stacking_ ensemble. It also covers the detection of profile anomalies, that is, people whose socioeconomic or health profile matches an age very different from the one they reported. All the work is done in _Python_ notebooks.
+The work covers the exploration and preparation of the dataset and the tuning of Machine Learning models. It also covers the detection of profile anomalies, that is, people whose socioeconomic or health profile matches an age very different from the one they reported. All the work is done in _Python_ notebooks.
 
 You can consult the [project assignment](./docs/assignment.pdf) and the [project report](./docs/report.pdf).
 
