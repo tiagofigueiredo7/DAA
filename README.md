@@ -17,7 +17,7 @@ Os notebooks estão em `src/` e devem ser corridos a partir dessa pasta, por est
 
 Os notebooks de modelação usam as funções de `src/funcoes_modelos.py`. A configuração escolhida na afinação fica em `src/tab/mod_tab/config_modelos.json` e as previsões intermédias em `src/cache_modelos/` (não incluída no repositório; é recriada ao correr os notebooks).
 
-As versões das bibliotecas estão em `requirements.txt` (`pip install -r requirements.txt`). Os resultados do XGBoost podem mudar ligeiramente com outra versão.
+Os notebooks foram corridos com Python 3.14. As versões das bibliotecas estão em `requirements.txt` (`pip install -r requirements.txt`). Os resultados do XGBoost podem mudar ligeiramente com outra versão.
 
 ## Estrutura de `src/`
 

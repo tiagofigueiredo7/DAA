@@ -1,4 +1,4 @@
 ﻿,features,erro médio (anos),correlação,% até 1 faixa,AUC 55 ou mais anos,previsões do outro lado dos 55
-todas as features,302.0,3.5726,0.9684,88.9062,1.0,10.0
-perfil geral,253.0,4.707,0.9443,79.4128,0.9742,965.0
-saúde,155.0,7.5261,0.8548,58.6611,0.9372,1539.0
+todas as features,302.0,3.533,0.969,89.1897,1.0,6.0
+perfil geral,239.0,4.9204,0.9392,77.6294,0.9724,995.0
+saúde,153.0,7.5831,0.8521,58.3318,0.9363,1541.0
