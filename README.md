@@ -6,9 +6,9 @@ O trabalho inclui a exploração e a preparação do _dataset_ e a afinação de
 Pode consultar o [enunciado](./docs/assignment.pdf) e o [relatório](./docs/report.pdf) do projeto.
 
 ## Membros do grupo
-- [Daydream127](https://github.com/Daydream127)
-- [RodrigoCancelinha](https://github.com/RodrigoCancelinha)
-- [tiagofigueiredo7](https://github.com/tiagofigueiredo7)
+- [Diogo Pinto](https://github.com/Daydream127)
+- [Rodrigo Cancelinha](https://github.com/RodrigoCancelinha)
+- [Tiago Figueiredo](https://github.com/tiagofigueiredo7)
 
 >[!Warning]
 >**Dependências:** Para correr o projeto é necessário ter o _Python_ 3.14 e as bibliotecas indicadas no ficheiro `requirements.txt`.
@@ -54,9 +54,9 @@ The work covers the exploration and preparation of the dataset and the tuning of
 You can consult the [project assignment](./docs/assignment.pdf) and the [project report](./docs/report.pdf).
 
 ## Group members
-- [Daydream127](https://github.com/Daydream127)
-- [RodrigoCancelinha](https://github.com/RodrigoCancelinha)
-- [tiagofigueiredo7](https://github.com/tiagofigueiredo7)
+- [Diogo Pinto](https://github.com/Daydream127)
+- [Rodrigo Cancelinha](https://github.com/RodrigoCancelinha)
+- [Tiago Figueiredo](https://github.com/tiagofigueiredo7)
 
 >[!Warning]
 >**Dependencies:** To run the project it is necessary to have _Python_ 3.14 and the libraries listed in the `requirements.txt` file.
